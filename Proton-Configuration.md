@@ -34,6 +34,14 @@ InitProxyFunctions=true
 ProxyLibrary=dxvk.dll
 ```
 
+### Nolvus Launcher
+
+If you were unable to install the Redirector automatically, you can get it [here](https://github.com/sableeyed/NolvusDashboard/raw/refs/heads/main/Nolvus.Dashboard/Resources/NolvusLauncher.exe)
+
+Place this file in your STEAM INSTALL version of Skyrim (Not Nolvus STOCK GAME). Rename `SkyrimSELauncher.exe` to `SkyrimSELauncher.exe.bak` and rename `NolvusLauncher.exe` to `SkyrimSELauncher.exe`
+
+Create a file in this same folder called `instancepath.txt` and in that file place the full path to Mod Organizer 2: `/full/path/to/Instances/Nolvus Ascension/MO2/ModOrganizer.exe`
+
 
 
 
