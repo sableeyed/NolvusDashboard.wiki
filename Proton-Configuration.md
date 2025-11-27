@@ -18,7 +18,7 @@ Once everything has finished installing, you need to add a new "drive" to your p
 
 Advanced users can do this from the command line by doing the following `ln -sf /full/path/to/Instances /path/to/steamapps/compatdata/489830/pfx/dosdevices/x:`
 
-Or if you want to use the GUI `protontricks 489830 --gui` and then click "Select the default wine prefix" and then OK. Then select "Run winecfg". This will bring up winecfg which will let you add drives graphically.
+Or if you want to use the GUI `protontricks 489830 --gui` and then click "Select the default wine prefix" and then OK. Then select "Run winecfg". This will bring up winecfg which will let you add drives graphically. Make sure to select X as the drive letter unless you want to edit ModOrganizer.ini to use a different drive letter.
 
 
 
