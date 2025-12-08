@@ -16,3 +16,7 @@ xdelta3 is needed for binary diffing of files (i.e. to downgrade Skyrim).
 wine is needed for BSArch.
 
 Installing through this app should be a near identical process to installing on Windows.
+
+# Post Installation
+
+Check out the [Proton Configuration](https://github.com/sableeyed/NolvusDashboard/wiki/Proton-Configuration) page for information on how to get started with launching MO2/Nolvus.
