@@ -13,6 +13,8 @@ You will need to restart for your changes to take effect.
 
 # Wine
 
+First off, if you have issues with Bottles, read their docs. This one in particular may be helpful https://docs.usebottles.com/flatpak/expose-directories
+
 Bazzite does not ship with wine and you cannot install wine through ostree, so we will need a frontend to manage it, install Bottles from Bazaar if you do not have it already.
 
 Once you have bottles installed run the following command in terminal: `mkdir -p ~/.local/share/NolvusDashboard`
@@ -20,7 +22,7 @@ Once you have bottles installed run the following command in terminal: `mkdir -p
 Next, open Bottles and "Create New Bottle":
 
 - Enter the name of `prefix` (lowercase)
-- Select "Application"
+- Select "Custom"
 - Select your preferred Runner (use wine and not proton)
 - For bottle directory type: `file:///var/home/{username}/.local/share/NolvusDashboard/` and then press "Select"
 
@@ -28,8 +30,14 @@ The default location for Bottles (soda, based on Wine 9.0) runner is `file:///va
 
 If you did everything correctly, you should see something like this:
 
-<img width="501" height="499" alt="image" src="https://github.com/user-attachments/assets/157f3098-83d4-4608-aff6-7c7e981e95ee" />
+<img width="495" height="494" alt="image" src="https://github.com/user-attachments/assets/5494c54e-2877-4ad0-abef-1ff99ac4888e" />
 
 
 When you are satisfied, you can click "Create"
+
+# Dependencies
+
+After your bottle is created, click on it and find "Dependencies". In the list, look for vcredist2022 and install it.
+
+You should now be able to run through the Nolvus installation.
 
