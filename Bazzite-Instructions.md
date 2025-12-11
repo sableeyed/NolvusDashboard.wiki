@@ -4,7 +4,7 @@ Bazzite is an immutable distribution so it works vastly different than a traditi
 
 # Software Requirements
 
-First you should make sure you have KDE Ark installed. This needs to be accessible at `/usr/bin/ark`.
+First you should make sure you have unzip installed. This needs to be accessible at `/usr/bin/unzip`.
 
 Next you need to install `xdelta3` and `.NET 9.0`. You must install the system packages and you can do so with the follow command: 
 `sudo rpm-ostree install xdelta dotnet-runtime-9.0`
