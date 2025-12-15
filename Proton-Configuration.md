@@ -1,5 +1,7 @@
 ## Prerequisites
 
+**IMPORTANT: Before doing anything here, make sure you have launched Skyrim SE at least once to initialize the prefix.  Failure to do so will prevent dependencies from installing and Nolvus will not work!  If this doesn't work (you encounter issues installing from Nolvus Dashboard), you can try initializing it manually by entering the following into your terminal: WINEPREFIX=/path/to/steamapps/compatdata/489830/pfx winetricks dotnet48 vcrun2022 -q **
+
 You will likely need two Proton Versions, 10-25 to install dependencies and 10-15 to actually run Nolvus after everything is configured and installed.  If you are unsure how to install different proton versions, ProtonUp-QT is a great way to easily manage this with a GUI.  Below are screenshots of ProtonUp-QT and how to install each version.
 
 
