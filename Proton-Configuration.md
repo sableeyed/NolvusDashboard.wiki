@@ -1,16 +1,39 @@
-# Prerequisites
+## Prerequisites
+-------
 
-## Proton
+-------
+You will likely need two Proton Versions, 10-25 to install dependencies and 10-15 to actually run Nolvus after everything is configured and installed.  If you are unsure how to install different proton versions, ProtonUp-QT is a great way to easily manage this with a GUI.  Below are screenshots of ProtonUp-QT and how to install each version.
+
+
+
+Step 1: Launch ProtonUp-QT
+![alt](https://i.imgur.com/pAlFGkV.png)
+---------
+
+
+Step 2: Select GE-Proton 10-25 in the dropdown menu.
+
+![alt](https://i.imgur.com/tgVz9Ms.png)
+---------
+Step 3: Click "Install" and wait for it to finish.  Restart steam if necessary to ensure the proper prefix is available in your proton compatibility list.  After ensuring it is in the list (picture below), select it and move on to the next step.
+
+![alt](https://i.imgur.com/HAFKY9l.png)
+----------
+
+
+
+## Proton prefix dependencies
 
 
 
 ### Required Software
-
-You will need to run the following verbs on your proton prefix like so
+First you will need to install dependencies to your Skyrim SE's proton prefix.  Make sure your proton prefix is set to 10-25 when you install the dependencies with the command below or you may encounter errors when launching from MO2.
+ 
+After you have set your Skyrim SE proton prefix to 10-25, you may proceed to install the dependencies.  To install the needed dependencies, run the following verbs on your Skyrim SE proton prefix like so
 
 `protontricks 489830 dotnet48 vcrun2022 dxvk corefonts d3dcompiler_42 d3dcompiler_43 d3dcompiler_46 d3dcompiler_47 -q`
 
-
+Wait for the terminal to finish processing everything, then move on to the next step.
 
 ### Drive Configuration
 
