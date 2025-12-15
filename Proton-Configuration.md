@@ -72,6 +72,10 @@ Place this file in your STEAM INSTALL version of Skyrim (Not Nolvus STOCK GAME).
 
 Create a file in this same folder called `instancepath.txt` and in that file place the full path to Mod Organizer 2: `/full/path/to/Instances/Nolvus Ascension/MO2/ModOrganizer.exe`
 
+### Final Steps
+
+Make sure you select the 10-15 prefix for Skyrim SE in Steam before launching.  After you have done so, go ahead and run Skryim SE from steam.  Happy gaming!
+
 
 
 
