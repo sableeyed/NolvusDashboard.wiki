@@ -25,3 +25,10 @@ This is a long-standing and not easily reproducible bug. Simply close the Dashbo
 
 GE-Proton 10.10 is generally the most stable, however if you need to interact with Nemesis Unlimited Behavior Engine, you will need to use Proton 8. If you are having issues with BodySlide try Proton 9.
 
+## What about Gentoo?
+- Compile xdelta3 with the LZMA flag
+- make sure `/usr/bin/bash` exists (copy the binary from `/bin/bash` or symlink it)
+
+## What about Bazzite?
+
+Check the Bazzite Instructions part of the Wiki.
