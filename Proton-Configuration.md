@@ -1,14 +1,13 @@
 ## Prerequisites
--------
 
--------
 You will likely need two Proton Versions, 10-25 to install dependencies and 10-15 to actually run Nolvus after everything is configured and installed.  If you are unsure how to install different proton versions, ProtonUp-QT is a great way to easily manage this with a GUI.  Below are screenshots of ProtonUp-QT and how to install each version.
 
 
 
 Step 1: Launch ProtonUp-QT
+
 ![alt](https://i.imgur.com/pAlFGkV.png)
----------
+
 
 
 Step 2: Select GE-Proton 10-25 in the dropdown menu.
