@@ -26,7 +26,7 @@ Step 3: Click "Install" and wait for it to finish.  Restart steam if necessary t
 
 
 ### Required Software
-First you will need to install dependencies to your Skyrim SE's proton prefix.  Make sure your proton prefix is set to 10-25 when you install the dependencies with the command below or you may encounter errors when launching from MO2.
+First you will need to install dependencies to your Skyrim SE's proton prefix.  Make sure your proton prefix is set to 10-25 when you install the dependencies with the command below or you may encounter errors when launching Nolvus from MO2.
  
 After you have set your Skyrim SE proton prefix to 10-25, you may proceed to install the dependencies.  To install the needed dependencies, run the following verbs on your Skyrim SE proton prefix like so
 
@@ -38,13 +38,16 @@ Wait for the terminal to finish processing everything, then move on to the next 
 
 Once everything has finished installing, you need to add a new "drive" to your proton prefix.
 
+If you want to use the GUI, go to your terminal and enter `protontricks 489830 --gui`.  Ignore all the warnings that pop up.  Then when it loads, click "Select the default wine prefix" and then OK. Then select "Run winecfg". This will bring up winecfg which will let you add drives graphically. Make sure to select X as the drive letter unless you want to edit ModOrganizer.ini to use a different drive letter.  Ensure that your path for the drive looks similar to the image below before clicking OK (it should point to the Nolvus folder that contains the subdirectory "Instances").
+
+![alt](https://i.imgur.com/nM4XW9t.png)
+
 Advanced users can do this from the command line by doing the following `ln -sf /full/path/to/Nolvus /path/to/steamapps/compatdata/489830/pfx/dosdevices/x:`
 
 for example: `ln -sf ~/Library/Nolvus ~/.steam/steamapps/compatdata/489830/pfx/dosdevices/x:` 
 
 **Where the "Nolvus" folder is  folder contains "Instances", not the "Instances" folder itself**
 
-Or if you want to use the GUI `protontricks 489830 --gui` and then click "Select the default wine prefix" and then OK. Then select "Run winecfg". This will bring up winecfg which will let you add drives graphically. Make sure to select X as the drive letter unless you want to edit ModOrganizer.ini to use a different drive letter.
 
 ### DXVK
 
@@ -63,7 +66,7 @@ ProxyLibrary=dxvk.dll
 
 ### Nolvus Launcher
 
-If you were unable to install the Redirector automatically, you can get it [here](https://github.com/sableeyed/NolvusDashboard/raw/refs/heads/main/Nolvus.Dashboard/Resources/NolvusLauncher.exe)
+To install the Redirector automatically, in the Nolvus Dashboard you can click "Manage" on your instance, and then "Setup Steam Redirector".  If this does not work for you, you can manually install it from [here](https://github.com/sableeyed/NolvusDashboard/raw/refs/heads/main/Nolvus.Dashboard/Resources/NolvusLauncher.exe)
 
 Place this file in your STEAM INSTALL version of Skyrim (Not Nolvus STOCK GAME). Rename `SkyrimSELauncher.exe` to `SkyrimSELauncher.exe.bak` and rename `NolvusLauncher.exe` to `SkyrimSELauncher.exe`
 
