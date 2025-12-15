@@ -1,1 +1,27 @@
-Welcome to the NolvusDashboard wiki!
+# Frequently Asked Questions
+
+Below you will find some issues that frequently arose during testing/installation.
+
+## Why is vanilla Skyrim launching?
+
+The most likely cause is that `gamePath` in ModOrganizer.ini is pointing to the Steam version of Skyrim and NOT the `STOCK GAME` folder.
+
+To fix it, ensure that your `[General]` section in ModOrganizer.ini looks something like this:
+
+```
+[General]
+gameName=Skyrim Special Edition
+selected_profile=@ByteArray(Nolvus Awakening)
+gamePath=@ByteArray(X:\\Instances\\Nolvus Awakening\\STOCK GAME)
+version=2.4.4
+first_start=false
+```
+
+## Why is the mod 'ENB Binaries' hanging/unable to install?
+
+This is a long-standing and not easily reproducible bug. Simply close the Dashboard and reopen it. Your installation will pick up where it left off.
+
+## What Proton version should I use?
+
+GE-Proton 10.10 is generally the most stable, however if you need to interact with Nemesis Unlimited Behavior Engine, you will need to use Proton 8. If you are having issues with BodySlide try Proton 9.
+
