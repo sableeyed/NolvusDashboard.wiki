@@ -1,15 +1,12 @@
 # Getting Started
 In order to run this program you will need the following libraries:
 - .NET Runtime 9.0
-- KDE Ark
 - xdelta3
 - wine
 - winetricks
 - protontricks
 
 Most of these are expected to be reachable through `/usr/bin/`
-
-KDE Ark is needed because `unar`, `bsdtar`, and `7z` have failed to extract certain CP1252 encoded files resulting in corrupt symbols in the file name. This prevents installation from succeeding.
 
 xdelta3 is needed for binary diffing of files (i.e. to downgrade Skyrim).
 
