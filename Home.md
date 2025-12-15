@@ -32,3 +32,22 @@ GE-Proton 10.10 is generally the most stable, however if you need to interact wi
 ## What about Bazzite?
 
 Check the Bazzite Instructions part of the Wiki.
+
+## Unable to download Mega Files?
+
+Make sure your account is not locked, or try VPN, or try Anonymous Mode.
+
+## Unable to download High Poly Head?
+
+Same issue as on Windows. Download it manually and place it in `Cache/Downloads` and try again.
+
+## rundll32.exe could not be started
+
+Ignore it and press "no".
+
+## I have issues compiling ReShade/ENB Shaders
+
+install `d3dcompiler_47` to your prefix. Place a copy in the STOCK GAME folder if the issue persists.
+
+
+
