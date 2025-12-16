@@ -74,6 +74,8 @@ If manually installing, place the downloaded file in your STEAM INSTALL version 
 
 Create a file in this same folder called `instancepath.txt` and in that file place the full path to Mod Organizer 2: `/full/path/to/Instances/Nolvus Ascension/MO2/ModOrganizer.exe`
 
+***NOTE: You cannot run the game through the shortcut created by Nolvus Dashboard!  You must run the game through the Steam Redirector.  The shortcut is only for launching the Nolvus Dashboard.***
+
 
 ### Final Steps
 
