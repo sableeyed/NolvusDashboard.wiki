@@ -74,6 +74,8 @@ If manually installing, place the downloaded file in your STEAM INSTALL version 
 
 Create a file in this same folder called `instancepath.txt` and in that file place the full path to Mod Organizer 2: `/full/path/to/Instances/Nolvus Ascension/MO2/ModOrganizer.exe`
 
+***NOTE: You cannot run this through the shortcut created by Nolvus Dashboard!  You must run the game through Skyrim Redirector.***
+
 ### Final Steps
 
 Make sure you select the 10-15 proton for Skyrim SE in Steam before launching.  After you have done so, go ahead and run Skryim SE from steam.  Happy gaming!
