@@ -53,17 +53,22 @@ for example: `ln -sf ~/Library/Nolvus ~/.steam/steamapps/compatdata/489830/pfx/d
 
 ### DXVK
 
+**If you are experiencing issues with Complex Parallax or low textures on mountains, you need to do this**
+
 Download the latest version of [dxvk](https://github.com/doitsujin/dxvk)
 
 Take d3d11.dll from the x64 folder and place it in your STOCK GAME directory. Rename this file to dxvk.dll, do not delete or rename the original d3d11.dll
 
-Then open enblocal.ini and add the following (should already be at the top)
+Then open enblocal.ini and make the following changes
 
 ```
 [PROXY]
 EnableProxyLibrary=true
 InitProxyFunctions=true
 ProxyLibrary=dxvk.dll
+
+[GLOBAL]
+LinuxVersion=true
 ```
 
 ### Nolvus Launcher
