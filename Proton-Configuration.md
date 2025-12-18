@@ -54,7 +54,7 @@ Advanced users can do this from the command line by doing the following `ln -sf 
 
 for example: `ln -sf ~/Library/Nolvus ~/.steam/steamapps/compatdata/489830/pfx/dosdevices/x:` 
 
-**Where the "Nolvus" folder is  folder contains "Instances", not the "Instances" folder itself**
+**Where the "Nolvus" folder is the folder that contains "Instances", not the "Instances" folder itself**
 
 
 ### DXVK
