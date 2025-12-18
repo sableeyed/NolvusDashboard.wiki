@@ -1,3 +1,5 @@
+Last updated 12-17-2025
+
 ## Prerequisites
 
 **IMPORTANT: Before doing anything here, make sure you have launched Skyrim SE at least once to initialize the prefix.  Failure to do so will prevent dependencies from installing and Nolvus will not work!  If this doesn't work (you encounter issues installing from Nolvus Dashboard), you can try initializing it manually by entering the following into your terminal: `WINEPREFIX=/path/to/steamapps/compatdata/489830/pfx winetricks dotnet48 vcrun2022 -q`**
