@@ -49,13 +49,15 @@ Ignore it and press "no".
 
 install `d3dcompiler_47` to your prefix. Place a copy in the STOCK GAME folder if the issue persists.
 
-## MO2 Failed to set up data paths
+## MO2 Failed to set up data paths / Your user probably lacks permission
 
-Check your ModOrganizer.ini and check your wine drive settings.
+Check your ModOrganizer.ini and check your wine drive settings
 
 `z:` must map to `/`
 
 `x:` must map to `/path/to/Nolvus` where `Nolvus` is the folder that contains `Instances`
+
+Make sure vcrun2022/dotnet48 are installed on the proton prefix
 
 Compare your ModOrganizer.ini to this one
 
