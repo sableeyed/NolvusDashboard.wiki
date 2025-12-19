@@ -49,6 +49,10 @@ Ignore it and press "no".
 
 install `d3dcompiler_47` to your prefix. Place a copy in the STOCK GAME folder if the issue persists.
 
+## MO2 is not launching at all
+
+Follow the [manual steps](https://github.com/sableeyed/NolvusDashboard/wiki/Proton-Configuration#nolvus-launcher) for the redirector
+
 ## MO2 Failed to set up data paths / Your user probably lacks permission
 
 Check your ModOrganizer.ini and check your wine drive settings
