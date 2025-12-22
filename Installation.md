@@ -16,4 +16,4 @@ Installing through this app should be a near identical process to installing on 
 
 # Post Installation
 
-Check out the [Proton Configuration](https://github.com/sableeyed/NolvusDashboard/wiki/Proton-Configuration) page for information on how to get started with launching MO2/Nolvus.
+Check out the [Proton Configuration and Post Installation Steps](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation) page for information on how to get started with launching MO2/Nolvus.
