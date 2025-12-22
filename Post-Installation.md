@@ -1,4 +1,4 @@
-# Post Installation Instructions
+# Proton Configuration
 
 Last updated 12-18-2025
 
