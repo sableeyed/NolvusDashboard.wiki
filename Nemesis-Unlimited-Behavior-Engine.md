@@ -1,5 +1,5 @@
 # Configuring
-You should use Proton8.0-5 or a GE-Proton8.* if you want to have success with Nemesis
+You should use Proton8.0-5 or a GE-Proton8.* if you want to have success with Nemesis.  **These steps will only work for the executable itself, in game menus will not work.**
 
 You will need to create a symlink in `STOCK GAME\Data` that points to the `Nemesis_Engine` folder.
 
