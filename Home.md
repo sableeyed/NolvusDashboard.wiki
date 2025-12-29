@@ -27,7 +27,7 @@ GE-Proton 10.10 is generally the most stable, though Custom Skills is broken on 
 
 ## What about Gentoo?
 - Compile xdelta3 with the LZMA flag
-- make sure `/usr/bin/bash` exists (copy the binary from `/bin/bash` or symlink it)
+- make sure all required libraries are in PATH
 
 ## What about Bazzite?
 
