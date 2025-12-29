@@ -23,7 +23,7 @@ This is a long-standing and not easily reproducible bug. Simply close the Dashbo
 
 ## What Proton version should I use?
 
-GE-Proton 10.10 is generally the most stable, though Custom Skills is broken on it UNLESS you fully wait for the menu to load (without alt tabbing before the entire menu is loaded, aka you can click Continue/New/Load game etc).  GE-Proton 10.11 seems to work OK as well. If you need to interact with Nemesis Unlimited Behavior Engine, you will need to use Proton 8. If you are having issues with BodySlide try Proton 9.
+GE-Proton 10.10 is generally the most stable, though Custom Skills is broken on it UNLESS you fully wait for the menu to load (without alt tabbing before the entire menu is loaded, aka you can click Continue/New/Load game etc).  GE-Proton 10.11 seems to work OK as well. If you need to interact with Nemesis Unlimited Behavior Engine, you will need to use Proton 8. If you are having issues with BodySlide try Proton 9.  **NOTE: Proton 8 and 9 for Nemesis and Bodyslide respectively will only work for the executable itself, in game menus will not work for them (e.g. the CBBE option in character creation will not work no matter what you do)!**
 
 ## What about Gentoo?
 - Compile xdelta3 with the LZMA flag
