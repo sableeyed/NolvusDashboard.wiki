@@ -51,7 +51,7 @@ install `d3dcompiler_47` to your prefix. Place a copy in the STOCK GAME folder i
 
 ## MO2 is not launching at all
 
-Follow the [manual steps](https://github.com/sableeyed/NolvusDashboard/wiki/Proton-Configuration#nolvus-launcher) for the redirector
+Follow the [manual steps](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation#nolvus-launcher) for the redirector
 
 ## MO2 Failed to set up data paths / Your user probably lacks permission
 
