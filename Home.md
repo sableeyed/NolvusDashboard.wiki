@@ -39,7 +39,7 @@ Make sure your account is not locked, or try VPN, or try Anonymous Mode.
 
 ## Unable to download High Poly Head?
 
-Same issue as on Windows. Download it manually and place it in `Cache/Downloads` and try again.
+Same issue as on Windows. Download it manually and place it in `Cache/Downloads` and try again.  Download from [here](https://drive.proton.me/urls/DFR468E018#R2sP405xQ4mz).
 
 ## rundll32.exe could not be started
 
