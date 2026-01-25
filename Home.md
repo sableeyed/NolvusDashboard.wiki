@@ -1,3 +1,6 @@
+# WARNING
+**The wiki is pending a full rewrite! Some of the information here is no longer applicable!**
+
 # Frequently Asked Questions
 
 Below you will find some issues that frequently arose during testing/installation.
