@@ -42,6 +42,7 @@ New to Nolvus? Start here!
 **Essential Requirements**
 
 - Linux
+- .NET 9 Runtime
 - Steam installed and logged in
 - Skyrim Special Edition with AE content installed
 - Launched vanilla Skyrim at least once
