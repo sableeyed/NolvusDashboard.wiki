@@ -1,3 +1,5 @@
+# The content on this page is stale and should no longer be used!
+---
 # Introduction
 
 Bazzite is an immutable distribution so it works vastly different than a traditional Linux system.
