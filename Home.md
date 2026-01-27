@@ -32,6 +32,7 @@ New to Nolvus? Start here!
 
 ### For Users
 - User Guide (Work In Progress)
+- Frequently Asked Questions (Work In Progress)
 
 ### Advanced Information
 
