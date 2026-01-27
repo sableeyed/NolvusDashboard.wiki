@@ -38,7 +38,7 @@ New to Nolvus? Start here!
 - Technical Guide (Work In Progress)
 - Roadmap (Work In Progress)
 
-## System Requirements:
+## System Requirements
 **Essential Requirements**
 
 - Linux
@@ -48,7 +48,7 @@ New to Nolvus? Start here!
 - Launched vanilla Skyrim at least once
 - Nexus Mods Premium (Free support coming soon)
 - protontricks
-- winetricks (make sure to update with `sudo winetricks --self-update)
+- winetricks (make sure to update with `sudo winetricks --self-update`)
 - xrandr (for resolution detection)
 - xwayland (if using a Wayland compositor)
 - GE-Proton 10.10 (for playing the mod list)
