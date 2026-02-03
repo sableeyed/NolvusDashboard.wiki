@@ -60,7 +60,7 @@ cd Nolvus
 ./NolvusDashboard
 ```
 
-If nothing happens, you did not install .NET Runtime 9, so I recommend you do some googling.
+If nothing happens, you did not install .NET Runtime 9, so I recommend you do some research on how to install packages on your specific Linux distribution.
 
 
 
