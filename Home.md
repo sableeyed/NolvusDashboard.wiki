@@ -25,7 +25,7 @@ While Nolvus is not officially supported on Linux, we have the blessing and supp
 
 New to Nolvus? Start here!
 
-1. User Guide (Work In Progress)
+1. [User Guide](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide) (Work In Progress)
 2. System Requirements (Work In Progress)
 
 ## Documentation
