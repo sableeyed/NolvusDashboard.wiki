@@ -40,6 +40,27 @@ Only the Steam version is supported. GOG and other versions are NOT supported.
 
 *protonup-qt is acceptable to install as a flatpak. You can find it on your distribution/Desktop Environment's store app.
 
+### Step 3: Download the Linux Dashboard
+
+Nolvus Linux is only available on Github, you should always use the [latest release](https://github.com/sableeyed/NolvusDashboard/releases/latest) unless instructed otherwise.
+
+You should have a file named Binaries-{version}.tar.gz, this file can be extracted graphically with something like Ark, or through the command line.
+
+```sh
+# extract Nolvus binaries
+tar xvzf Binaries-3.8.6.1.tar.gz
+```
+
+Either option will give you a folder named "Nolvus", you can place this anywhere you want - these are the Dashboard files and not the instance itself.
+
+You can now launch the dashboard by double clicking `NolvusDashboard` or by running it through your terminal (your terminal must be in the same working directory as the "Nolvus" Folder. If you don't know what this means launch it by double clicking.
+
+```sh
+cd Nolvus
+./NolvusDashboard
+```
+
+If nothing happens, you did not install .NET Runtime 9, so I recommend you do some googling.
 
 
 
