@@ -107,7 +107,17 @@ Click on the Settings cog next to your username at the top right of the dashboar
 <img width="614" height="681" alt="image" src="https://github.com/user-attachments/assets/e08d0510-922c-4c95-80a0-ddbcb782ec2e" />
 
 
+### Step 5: Pick your Instance and install
+
+From here everything is very simple, pick if you want to install Ascension (v5) or Awakening (v6), select your Instance and Archive directories - these can be changed but they will default to the Instances folder inside your Dashboard - and then follow the GUI to pick your preferred options for your instance.
+
+If Resolution/Downscaled Resolution does not work correctly then you have not installed xrandr and/or you are missing xwayland!!
+
+Choose how you would like to manage your errors and begin the installation.
+
+If the dashboard ever appears to have frozen, simply restart the program and it will resume from where it left off. If it appears frozen at Lodgen/DyndoLOD - IT IS NOT. Let it finish! The only freezing issue at this time occurs after downloading ENB!
 
 
+## Post Installation
 
-
+TODO
