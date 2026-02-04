@@ -53,7 +53,7 @@ tar xvzf Binaries-3.8.6.1.tar.gz
 
 Either option will give you a folder named "Nolvus", you can place this anywhere you want - these are the Dashboard files and not the instance itself.
 
-You can now launch the dashboard by double clicking `NolvusDashboard` or by running it through your terminal (your terminal must be in the same working directory as the "Nolvus" Folder. If you don't know what this means launch it by double clicking.
+You can now launch the dashboard by double clicking `NolvusDashboard` or by running it through your terminal. $${\color{red}Your \space terminal \space must \space be \space in \space the \space same \space working \space directory \space as \space the \space "Nolvus" \space Folder.}$$ If you don't know what this means launch it by double clicking.
 
 ```sh
 cd Nolvus
@@ -61,6 +61,42 @@ cd Nolvus
 ```
 
 If nothing happens, you did not install .NET Runtime 9, so I recommend you do some research on how to install packages on your specific Linux distribution.
+
+
+## Getting Started
+
+The first few frames are, I feel, are very self explanatory.
+
+### Step 1: Setting up your Dashboard
+
+Select your Skyrim installation directory. This can be a copy and doesn't have to be your steam directory, however whatever you provide MUST be the latest Steam version with the AE content installed.
+
+<img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2cad0d3-6cbb-4a73-9e04-9c3cdb906b6d" />
+
+### Step 2: Nexus Authentication
+
+If the embedded browser does not appear here, I have only seen it be a problem on Bazzite with distrobox.
+
+<img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2381f37-b48e-498c-9422-f6502928c065" />
+
+<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/b98367b9-a424-440d-ad94-cbb8685d323a" />
+
+
+Enter your Nexus credentials, click "Log in", and then select "Authorise" on the Nolvus SSO Page.
+
+<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/07841b57-6465-40e1-92ca-70e41c196101" />
+
+
+You will know it is successful or not.
+
+<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/ea21505d-2ccd-4b95-8e5d-7b7c25471c6b" />
+
+### Step 3: Nolvus Authentication
+
+Next you will need to authenticate with the Nolvus service - this is NOT your Nexus login. If you do not have an account you will need to [register](https://www.nolvus.net/account/register)
+
+<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/98fae83d-6da6-46e0-992d-020083f275f9" />
+
 
 
 
