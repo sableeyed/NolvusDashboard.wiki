@@ -98,5 +98,16 @@ Next you will need to authenticate with the Nolvus service - this is NOT your Ne
 <img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/98fae83d-6da6-46e0-992d-020083f275f9" />
 
 
+### Step 4: Mega Authentication
+
+This part is highly recommended as using an anonymous connection (the default) may cause files hosted on Mega.nz to fail. If you do not have an account, [register](https://mega.nz/register) one.
+
+Click on the Settings cog next to your username at the top right of the dashboard. Uncheck "Anonymous Connection" and enter your mega credentials and hit "Save". The dashboard will report if it is successful. Afterwards you can press the "Back" button.
+
+<img width="614" height="681" alt="image" src="https://github.com/user-attachments/assets/e08d0510-922c-4c95-80a0-ddbcb782ec2e" />
+
+
+
+
 
 
