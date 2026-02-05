@@ -16,7 +16,7 @@ Below you will find common issues that may arise during/after installation and h
 
 The most likely issue is that the `gamePath` variable in ModOrganizer.ini is pointing to the Steam installation of Skyrim and not the Nolvus `STOCK GAME` folder.
 
-To fix this, open ModOrganizer.ini in a text editor and ensure the `[General]` section looks like this:
+To fix this, open ModOrganizer.ini in a text editor and ensure the `[General]` section and `[Settings]` section looks like this:
 
 ```
 [General]
@@ -25,6 +25,9 @@ selected_profile=@ByteArray(Nolvus Awakening)
 gamePath=@ByteArray(X:\\Instances\\Nolvus Awakening\\STOCK GAME)
 version=2.4.4
 first_start=false
+...
+[Settings]
+base_directory=X:\\Instances\\Nolvus Awakening\\MODS
 ```
 
 Save the file and try to launch it again.
