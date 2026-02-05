@@ -120,4 +120,45 @@ If the dashboard ever appears to have frozen, simply restart the program and it 
 
 ## Post Installation
 
-TODO
+### Prepare your Proton Prefix
+
+You will need to download GE-Proton 10.25 with Protonup-Qt. Once you have done that restart Steam. Then,
+
+- Go to your library
+- Find Skyrim Special Edition and Right Click it and click "Properties"
+- Find the compatibility tab
+- Select "Force the use of a specific Steam Play compatibility tool"
+- Change to GE-Proton 10.25 and close the dialog
+
+Next you will need to delete your Skyrim Proton Prefix, because depending on the version of Proton that "Created" it, the next steps will fail.
+
+- Find the "steamapps" folder where Skyrim is installed
+- Open the "compatdata" folder
+- Delete the folder named "489830"
+- Launch vanilla Skyrim (to the launcher is fine, not the main menu)
+- Close it
+
+### Install Launcher and Dependencies
+
+If you have done the above correctly you may now "Manage" your instance and
+
+- Perform Post Installation Tasks
+- Setup Steam Redirector
+
+as shown in the picture below.
+
+**With the Steam Redirector installed, launching Skyrim will launch MO2, which can then be used to play Nolvus. This is MANDATORY**
+
+<img width="1224" height="828" alt="image" src="https://github.com/user-attachments/assets/d176d547-3657-4f2f-8458-32a913cf47cd" />
+
+
+### Additional Options
+
+- Create MO2 Prefix
+   * Only needed if you want to use MO2 outside of Steam
+   * Launching MO2 outside of Steam is useful if you want to add mods
+- Add Desktop Shortcut
+   * Only needed if you created the MO2 Prefix
+   * You cannot launch Nolvus this way, it is just so you can manage MO2 without running the Dashboard
+
+
