@@ -21,15 +21,15 @@ While Nolvus is not officially supported on Linux, we have the blessing and supp
 
 ## Quick Start
 
-New to Nolvus? Start here!
+Familiar with the Windows version and ready to get started?
 
-1. [User Guide](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide) (Work In Progress)
-2. System Requirements (Work In Progress)
+1. [Quick Start](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#getting-started)
+2. [System Requirements](https://github.com/sableeyed/NolvusDashboard/wiki#system-requirements)
 
 ## Documentation
 
 ### For Users
-- User Guide (Work In Progress)
+- [Complete User Guide](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide)
 - Frequently Asked Questions (Work In Progress)
 
 ### Advanced Information
