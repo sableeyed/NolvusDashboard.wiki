@@ -7,8 +7,6 @@
 </div>
 
 ---
-# WIKI PENDING A FULL REWRITE - PLEASE SEE THE [OLD HOME PAGE](https://github.com/sableeyed/NolvusDashboard/wiki/FAQ-%E2%80%90-MIGRATED) FOR FREQUENTLY ASKED QUESTIONS
----
 
 # Nolvus Dashboard for Linux
 Welcome to Nolvus for Linux Wiki, a Linux native solution for the Nolvus mod list!
