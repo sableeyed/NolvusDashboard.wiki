@@ -164,5 +164,18 @@ as shown in the picture below.
 
 ## Finalizing
 
-WIP
+Assuming everything above worked correctly, download GE-Proton 10.10 and set your Steam Compatibility tool for Skyrim to it.
+
+If you know what you are doing and would like additional optimizations you can use these launch options, otherwise everything should work fine.
+
+`DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=1 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%`
+
+## Troubleshoot and FAQ
+
+The wiki is currently being reorganized. 
+
+If you are having ENB issues such as low quality textures or messed up complex parallax, you can see the [old post-install](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation) instructions on how to setup DXVK.
+
+For other issues, please see the old [FAQ](https://github.com/sableeyed/NolvusDashboard/wiki/FAQ-%E2%80%90-MIGRATED) as all common issues are addressed on it.
+
 
