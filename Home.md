@@ -30,7 +30,7 @@ Familiar with the Windows version and ready to get started?
 
 ### For Users
 - [Complete User Guide](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide)
-- Frequently Asked Questions (Work In Progress)
+- [Frequently Asked Questions](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions)
 
 ### Advanced Information
 
