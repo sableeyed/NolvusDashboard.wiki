@@ -137,6 +137,7 @@ Next you will need to delete your Skyrim Proton Prefix, because depending on the
 - Delete the folder named "489830"
 - Launch vanilla Skyrim (to the launcher is fine, not the main menu)
 - Close it
+- Open terminal and run `sudo winetricks --self-update` otherwise post install tasks may silently fail
 
 ### Install Launcher and Dependencies
 
@@ -161,4 +162,7 @@ as shown in the picture below.
    * Only needed if you created the MO2 Prefix
    * You cannot launch Nolvus this way, it is just so you can manage MO2 without running the Dashboard
 
+## Finalizing
+
+WIP
 
