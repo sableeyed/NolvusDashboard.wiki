@@ -87,30 +87,35 @@ selected_profile=@ByteArray(Nolvus Awakening)
 gamePath=@ByteArray(X:\\Instances\\Nolvus Awakening\\STOCK GAME)
 version=2.4.4
 first_start=false
+backup_install=false
 
 [PluginPersistance]
 Python%20Proxy\tryInit=false
 
-[recentDirectories]
-size=0
-
 [Widgets]
-SettingsDialog_tabWidget_index=0
+SettingsDialog_tabWidget_index=3
 MainWindow_executablesListBox_index=1
 MainWindow_tabWidget_index=0
 MainWindow_dataTabShowOnlyConflicts_checked=false
 MainWindow_dataTabShowFromArchives_checked=false
 MainWindow_groupCombo_index=0
-MainWindow_modList_index=DLC: HearthFires, DLC: Dragonborn, DLC: Dawnguard, Overwrite
-MainWindow_filters_index=0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+MainWindow_modList_index=@Invalid()
+MainWindow_filters_index=0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
 MainWindow_filtersAnd_checked=true
 MainWindow_filtersOr_checked=false
 MainWindow_filtersSeparators_index=0
+ModInfoTabOrder=tabText tabIni tabImages tabESPs tabConflicts tabCategories tabNexus tabNotes tabFiles
+ModInfoDialog_tabWidget_index=0
+ModInfoDialog_imagesShowDDS_checked=false
+ModInfoDialog_tabConflictsTabs_index=0
+ModInfoDialog_conflictsAdvancedShowNoConflict_checked=true
+ModInfoDialog_conflictsAdvancedShowAll_checked=true
+ModInfoDialog_conflictsAdvancedShowNearest_checked=false
 
 [Geometry]
 ProfilesDialog_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\0\0\x2\xce\0\0\x1N\0\0\x4\xb1\0\0\x2\xb9\0\0\x2\xcf\0\0\x1m\0\0\x4\xb0\0\0\x2\xb8\0\0\0\0\0\0\0\0\a\x80\0\0\x2\xcf\0\0\x1m\0\0\x4\xb0\0\0\x2\xb8)
-MainWindow_state=@ByteArray(\0\0\0\xff\0\0\0\0\xfd\0\0\0\x1\0\0\0\x3\0\0\a\x80\0\0\0\x30\xfc\x1\0\0\0\x1\xfb\0\0\0\xe\0l\0o\0g\0\x44\0o\0\x63\0k\x1\0\0\0\0\0\0\a\x80\0\0\0^\0\xff\xff\xff\0\0\a\x80\0\0\x3\x8f\0\0\0\x4\0\0\0\x4\0\0\0\b\0\0\0\b\xfc\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\xe\0t\0o\0o\0l\0\x42\0\x61\0r\x1\0\0\0\0\xff\xff\xff\xff\0\0\0\0\0\0\0\0)
-MainWindow_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\0\0\0\x2\0\0\0\x5\0\0\a}\0\0\x4\x35\0\0\0\0\0\0\0\xf7\0\0\x5\x13\0\0\x4\x16\0\0\0\0\x2\0\0\0\a\x80\0\0\0\0\0\0\0\x1b\0\0\a\x7f\0\0\x4\x37)
+MainWindow_state=@ByteArray(\0\0\0\xff\0\0\0\0\xfd\0\0\0\x1\0\0\0\x3\0\0\x3\xbb\0\0\0\x30\xfc\x1\0\0\0\x1\xfb\0\0\0\xe\0l\0o\0g\0\x44\0o\0\x63\0k\x1\0\0\0\0\0\0\x3\xbb\0\0\0^\0\xff\xff\xff\0\0\x3\xbb\0\0\x1\x61\0\0\0\x4\0\0\0\x4\0\0\0\b\0\0\0\b\xfc\0\0\0\x1\0\0\0\x2\0\0\0\x1\0\0\0\xe\0t\0o\0o\0l\0\x42\0\x61\0r\x1\0\0\0\0\xff\xff\xff\xff\0\0\0\0\0\0\0\0)
+MainWindow_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\0\0\0\x2\xff\xff\xff\xfe\0\0\x3\xb8\0\0\x1\xff\0\0\0\0\0\0\0\x14\0\0\x3\xba\0\0\x2~\0\0\0\0\x2\0\0\0\a\x80\0\0\0\0\0\0\0\x14\0\0\x3\xba\0\0\x2\x1)
 MainWindow_docks_logDock_size=48
 MainWindow_menuBar_visibility=true
 MainWindow_statusBar_visibility=true
@@ -121,11 +126,28 @@ MainWindow_splitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\x3\xf3\0\0
 MainWindow_categoriesSplitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\x1\b\0\0\x2\xe2\0\xff\xff\xff\xff\x1\0\0\0\x1\0)
 MainWindow_monitor=0
 MainWindow_categoriesGroup_visibility=false
-MainWindow_espList_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\x2\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x2\xd5\0\0\0\x4\x1\x1\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x4\0\0\x1M\0\0\0\x1\0\0\0\0\0\0\0'\0\0\0\x1\0\0\0\0\0\0\0\x31\0\0\0\x1\0\0\0\0\0\0\x1\x30\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x44)
-MainWindow_downloadView_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\x1\x1\0\0\0\0\0\0\0\0\0\0\0\b\xf0\0\0\0\x4\0\0\0\x4\0\0\0\x64\0\0\0\x5\0\0\0\x64\0\0\0\x6\0\0\0\x64\0\0\0\a\0\0\0\x64\0\0\x2l\0\0\0\b\x1\x1\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\b\0\0\x1U\0\0\0\x1\0\0\0\0\0\0\0O\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x3\xe8\x1\0\0\0\0)
+MainWindow_espList_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\x2\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x1\xe9\0\0\0\x4\x1\x1\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x4\0\0\x1M\0\0\0\x1\0\0\0\0\0\0\0'\0\0\0\x1\0\0\0\0\0\0\0\x31\0\0\0\x1\0\0\0\0\0\0\0\x44\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x44)
+MainWindow_downloadView_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\x1\x1\0\0\0\0\0\0\0\0\0\0\0\b\xf0\0\0\0\x4\0\0\0\x6\0\0\0\x64\0\0\0\a\0\0\0\x64\0\0\0\x4\0\0\0\x64\0\0\0\x5\0\0\0\x64\0\0\x2l\0\0\0\b\x1\x1\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\b\0\0\x1U\0\0\0\x1\0\0\0\0\0\0\0O\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x3\xe8\x1\0\0\0\0)
 MainWindow_savegameList_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x2l\0\0\0\x2\x1\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x2\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x2\b\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
-MainWindow_dataTree_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x2X\0\0\0\x5\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x5\0\0\0\xc8\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
-MainWindow_modList_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\t\x1\0\0\0\0\0\0\0\0\0\0\0\vh\x5\0\0\0\x5\0\0\0\x3\0\0\0'\0\0\0\x5\0\0\0'\0\0\0\x6\0\0\0'\0\0\0\b\0\0\0'\0\0\0\n\0\0\0'\0\0\x4P\0\0\0\v\x1\x1\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0#\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\v\0\0\x1\xf8\0\0\0\x1\0\0\0\0\0\0\0\x38\0\0\0\x1\0\0\0\0\0\0\0(\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0:\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\x31\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x1\x8d\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x3\xe8\x1\0\0\0\x31)
+MainWindow_dataTree_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x2l\0\0\0\x5\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x5\0\0\0\xc8\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0x\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
+MainWindow_modList_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\t\x1\0\0\0\0\0\0\0\0\0\0\0\vh\x5\0\0\0\x5\0\0\0\n\0\0\0'\0\0\0\b\0\0\0'\0\0\0\x3\0\0\0'\0\0\0\x6\0\0\0'\0\0\0\x5\0\0\0'\0\0\x4P\0\0\0\v\x1\x1\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0#\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\v\0\0\x1\xf8\0\0\0\x1\0\0\0\0\0\0\0\x38\0\0\0\x1\0\0\0\0\0\0\0(\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0:\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\x31\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x1\x8d\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\x3\xe8\x1\0\0\0\x31)
+InstanceManagerDialog_geometry="@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\xff\xff\xf5\xcc\0\0\x2y\xff\xff\xf9;\0\0\x4\xa7\xff\xff\xf5\xca\0\0\x2\x8f\xff\xff\xf9=\0\0\x4\xa9\0\0\0\x1\0\0\0\0\x5\xa0\xff\xff\xf5\xca\0\0\x2\x8f\xff\xff\xf9=\0\0\x4\xa9)"
+ProblemsDialog_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\xff\xff\xf6g\0\0\x2\xca\xff\xff\xf8\xa0\0\0\x4U\xff\xff\xf6\x65\0\0\x2\xe0\xff\xff\xf8\xa2\0\0\x4W\0\0\0\x1\0\0\0\0\x5\xa0\xff\xff\xf6\x65\0\0\x2\xe0\xff\xff\xf8\xa2\0\0\x4W)
+EditExecutablesDialog_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\0\0\0\xb3\0\0\x1\x64\0\0\x4\x9d\0\0\x3w\0\0\0\xb1\0\0\x1z\0\0\x4\x9f\0\0\x3y\0\0\0\0\0\0\0\0\a\x80\0\0\0\xb1\0\0\x1z\0\0\x4\x9f\0\0\x3y)
+ModInfoDialog_tabTextSplitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\0\xc8\0\0\0\xc4\0\xff\xff\xff\xff\x1\0\0\0\x1\0)
+ModInfoDialog_tabIniSplitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\0\xc8\0\0\0\xc4\x1\xff\xff\xff\xff\x1\0\0\0\x1\0)
+ModInfoDialog_tabImagesSplitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\0\x80\0\0\0\x66\0\xff\xff\xff\xff\x1\0\0\0\x1\0)
+ModInfoDialog_ESPsSplitter_state=@ByteArray(\0\0\0\xff\0\0\0\x1\0\0\0\x2\0\0\0^\0\0\0\x87\x1\xff\xff\xff\xff\x1\0\0\0\x1\0)
+ModInfoDialog_overwriteExpander_state=@ByteArray(\x1)
+ModInfoDialog_overwrittenExpander_state=@ByteArray(\x1)
+ModInfoDialog_noConflictExpander_state=@ByteArray(\0)
+ModInfoDialog_overwriteTree_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\xc8\0\0\0\x2\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x2\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
+ModInfoDialog_noConflictTree_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x64\0\0\0\x1\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x1\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
+ModInfoDialog_overwrittenTree_state=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\xc8\0\0\0\x2\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x2\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)
+ModInfoDialog_conflictsAdvancedList_state="@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x1,\0\0\0\x3\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x3\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)"
+ModInfoDialog_filetree_state="@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x2l\0\0\0\x4\x1\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x81\0\0\0\0\0\0\0\x4\0\0\x1,\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0x\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\x64)"
+ModInfoDialog_geometry="@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\xff\xff\xf5\xdd\0\0\x2{\xff\xff\xf9*\0\0\x4\xa4\xff\xff\xf5\xdb\0\0\x2\x91\xff\xff\xf9,\0\0\x4\xa6\0\0\0\x1\0\0\0\0\x5\xa0\xff\xff\xf5\xdb\0\0\x2\x91\xff\xff\xf9,\0\0\x4\xa6)"
+SettingsDialog_geometry=@ByteArray(\x1\xd9\xd0\xcb\0\x3\0\0\0\0\x2\x1c\0\0\0\xd9\0\0\x5K\0\0\x3<\0\0\x2\x1a\0\0\0\xef\0\0\x5M\0\0\x3>\0\0\0\0\0\0\0\0\a\x80\0\0\x2\x1a\0\0\0\xef\0\0\x5M\0\0\x3>)
 
 [Settings]
 log_level=3
@@ -270,14 +292,14 @@ size=8
 5\title=Nemesis Unlimited Behavior Engine
 5\toolbar=true
 5\workingDirectory=X:\\Instances\\Nolvus Awakening\\MODS\\mods\\Nemesis Unlimited Behavior Engine\\Nemesis_Engine
-6\arguments=-D:"X:\Instances\Nolvus Awakening\STOCK GAME\Data" -I:"X:\Instances\Nolvus Awakening\MODS\profiles\Nolvus Awakening\Skyrim.ini" -P:"X:\Instances\Nolvus Awakening\MODS\profiles\Nolvus Awakening\plugins.txt"
+6\arguments=-D:\"X:\\Instances\\Nolvus Awakening\\STOCK GAME\\Data\" -I:\"X:\\Instances\\Nolvus Awakening\\MODS\\profiles\\Nolvus Awakening\\Skyrim.ini\" -P:\"X:\\Instances\\Nolvus Awakening\\MODS\\profiles\\Nolvus Awakening\\plugins.txt\"
 6\binary=X:/Instances/Nolvus Awakening/TOOLS/SSE Edit/SSEEdit.exe
 6\hide=false
 6\ownicon=true
 6\steamAppID=
 6\title=xEdit
 6\toolbar=true
-6\workingDirectory=X:\\Instances\\Nolvus Awakening\\TOOLS\\SSE Edit
+6\workingDirectory=X:/Instances/Nolvus Awakening/TOOLS/SSE Edit
 7\arguments=
 7\binary=X:/Instances/Nolvus Awakening/TOOLS/SSE Edit/SSEEditQuickAutoClean.exe
 7\hide=false
@@ -294,6 +316,12 @@ size=8
 8\title=Body Slide
 8\toolbar=true
 8\workingDirectory=X:\\Instances\\Nolvus Awakening\\MODS\\mods\\BodySlide and Outfit Studio\\CalienteTools\\BodySlide
+
+[DialogChoices]
+steamQuery\BodySlide%20x64.exe=65536
+steamQuery\Nemesis%20Unlimited%20Behavior%20Engine.exe=65536
+steamQuery\SSEEdit.exe=65536
+
 ```
 
 
