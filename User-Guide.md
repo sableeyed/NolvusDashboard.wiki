@@ -143,10 +143,10 @@ Next you will need to delete your Skyrim Proton Prefix, because depending on the
 
 If you have done the above correctly you may now "Manage" your instance and
 
-- Perform Post Installation Tasks
+- ~~Perform Post Installation Tasks~~ Proton Manager
 - Setup Steam Redirector
 
-as shown in the picture below.
+as shown in the picture below. **NOTE: IT IS NOW CALLED PROTON MANAGER (NOT SHOWN IN SCREENSHOT)**
 
 **With the Steam Redirector installed, launching Skyrim will launch MO2, which can then be used to play Nolvus. This is MANDATORY**
 
