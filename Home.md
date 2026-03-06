@@ -45,7 +45,7 @@ Familiar with the Windows version and ready to get started?
 - Steam installed and logged in
 - Skyrim Special Edition with AE content installed
 - Launched vanilla Skyrim at least once
-- Nexus Mods Premium (Free support coming soon)
+- Nexus Mods Account (Premium account is ideal)
 - protontricks
 - winetricks (make sure to update with `sudo winetricks --self-update`)
 - xrandr (for resolution detection)
