@@ -1,8 +1,8 @@
 # Proton Configuration
 
-Last updated 12-18-2025
+Last updated 3/16/2026
 
-**Read this entire page very carefully and follow all steps.**
+**THIS SECTION FOR MANUAL CONFIGURATION ONLY**
 
 ## Prerequisites
 
