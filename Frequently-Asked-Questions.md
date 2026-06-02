@@ -70,6 +70,10 @@ This should not be an issue if you performed the automated Post Install tasks su
 
 You will need to install the Steam Redirector as shown in the user guide. If that did not work, please install it [manually](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation#nolvus-launcher).
 
+## Q: My controller is not working
+
+Open your steam launch options for Skyrim and set (or add) the following `PROTON_DISABLE_HIDRAW=1 %command%` parameters. If you already have something with `%command%`, just add `PROTON_DISABLE_HIDRAW=1` somewhere before it.
+
 ## Q: MO2 failed to set up data paths / Your user probably lacks permission
 
 This should hopefully no longer be an issue with the automated Post Installation feature, but if you did not follow them or would like to double check here is the best known fix.
