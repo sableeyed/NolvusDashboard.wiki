@@ -76,13 +76,12 @@ Open your steam launch options for Skyrim and set (or add) the following `PROTON
 
 ## Q: MO2 failed to set up data paths / Your user probably lacks permission
 
-This should hopefully no longer be an issue with the automated Post Installation feature, but if you did not follow them or would like to double check here is the best known fix.
-
 ### Check your ModOrganizer.ini and wine drive settings
 - `Z:` must map to `/` (this is the default for every wine prefix)
-- `X:` must map to `/path/to/Nolvus` where `Nolvus` is the folder that contains the `Instances` folder (e.g., `/home/user/Nolvus`)
-- Make sure you have ran `protontricks 489830 vcrun2022 dotnet48`
-- Compare your ModOrganizer.ini to the one listed below
+- `X:` must map to `/path/to/Nolvus` where `Nolvus` is the folder that contains the `Instances` folder (e.g., `/home/maddie/Library/Nolvus`)
+  * My full path to Nolvus Awakening looks like this `/home/maddie/Library/Nolvus/Instances/Nolvus Awakening`, you MUST have `X:` pointing to the `Nolvus` folder that contains the `Instances` folder, unless you know what you are doing and can resolve errors manually!
+- Make sure you have ran `protontricks 489830 vcrun2022 dotnet48 d3dcompiler_47 dxvk`
+- Compare your ModOrganizer.ini to the one listed below (If you followed the above instructions you can use this ModOrganizer.ini, just replace "Nolvus Awakening" with your instance name if applicable - like "Nolvus Ascension" or "Graphics Only", etc.)
 
 ```
 [General]
