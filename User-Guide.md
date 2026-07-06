@@ -23,6 +23,29 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 
 ## Prerequisites
 
+### Step 0: Proton Prefix
+
+If you are starting from a fresh install, I highly recommend deleting the Proton folder for Skyrim before beginning.
+
+The location of this folder depends on where Skyrim is installed.
+
+If it exists, delete `steamapps/compatdata/489830` - this is the Proton Prefix for Skyrim. If this folder doesn't exist because you have never launched Skyrim, that is fine.
+
+Before you launch Skyrim, open the "Properties" page for it in Steam, and select the "Compatibility" tab. Force the use of a specific tool and choose something that is not Valve's Proton (Proton Experimental, Proton Hotfix, Proton 11, etc). Failure to do this step might cause issues later when trying to install .NET Framework for Mod Organizer 2.
+
+Known working Proton versions are:
+- GE Proton 10.10
+- GE Proton 10.15
+- GE Proton 10.25 - Previously recommended only for installing dependencies
+- GE Proton 10.34
+- Proton CachyOS SLR (10 or 11)
+
+Example screenshot below
+
+<img width="1269" height="907" alt="image" src="https://github.com/user-attachments/assets/9942c1d6-bda5-4ddc-8a92-86b2fddab146" />
+
+
+
 ### Step 1: Install Skyrim with AE Content
 
 Similar to how Nolvus works on Windows, you should have installed Skyrim Special Edition through Steam and downloaded the Anniversary Edition (AE) content. To get the AE content, you will have to launch the game to the main menu and let it download everything for you. Do NOT alt-tab off the screen. Just wait patiently until the download is done.
