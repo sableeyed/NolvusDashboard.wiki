@@ -23,7 +23,18 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 
 ## Prerequisites
 
-### Step 0: Proton Prefix
+### Step 0: Ensure you have all the necessary software installed through your package manager
+
+* .NET Runtime 9
+* Winetricks
+* Protontricks
+* Protonup-Qt or ProtonPlus*
+* xrandr
+* xorg-xwayland (if using Wayland, the name of this package is different for each Linux Distribution)
+
+*These are acceptable to install as Flatpak.
+
+### Step 1: Proton Prefix
 
 If you are starting from a fresh install, I highly recommend deleting the Proton folder for Skyrim before beginning.
 
@@ -40,28 +51,17 @@ Known working Proton versions are:
 - GE Proton 10.34
 - Proton CachyOS SLR (10 or 11)
 
-Example screenshot below
+Example screenshot below. Specific versions of GE Proton and Proton CachyOS can be installed with ProtonPlus or Protonup-Qt, which are listed in Step 0 as requirements.
 
 <img width="1269" height="907" alt="image" src="https://github.com/user-attachments/assets/9942c1d6-bda5-4ddc-8a92-86b2fddab146" />
 
 
 
-### Step 1: Install Skyrim with AE Content
+### Step 2: Install Skyrim with AE Content
 
 Similar to how Nolvus works on Windows, you should have installed Skyrim Special Edition through Steam and downloaded the Anniversary Edition (AE) content. To get the AE content, you will have to launch the game to the main menu and let it download everything for you. Do NOT alt-tab off the screen. Just wait patiently until the download is done.
 
 Only the Steam version is supported. GOG and other versions are NOT supported.
-
-### Step 2: Ensure you have all the necessary software installed through your package manager
-
-* .NET Runtime 9
-* Winetricks
-* Protontricks
-* Protonup-Qt or ProtonPlus*
-* xrandr
-* xorg-xwayland (if using Wayland, the name of this package is different for each Linux Distribution)
-
-*These are acceptable to install as Flatpak.
 
 ### Step 3: Download the Linux Dashboard
 
