@@ -106,13 +106,15 @@ This part is highly recommended as using an anonymous connection (the default) m
 
 ### Step 5: Pick your Instance and install
 
+Before you begin installing, I highly recommend downloading [ENB](http://enbdev.com/mod_tesskyrimse_v0347.htm) and manually placing the zip file in "Cache/Downloads". At the time of Writing, Nolvus v5 and v6 use v0.347 as a base, and patch it from there.
+
 From here everything is very simple, pick if you want to install Ascension (v5) or Awakening (v6), select your Instance and Archive directories - these can be changed but they will default to the Instances folder inside your Dashboard - and then follow the GUI to pick your preferred options for your instance.
 
 If Resolution/Downscaled Resolution does not work correctly then you have not installed xrandr and/or you are missing xwayland!!
 
 Choose how you would like to manage your errors and begin the installation.
 
-If the dashboard ever appears to have frozen, simply restart the program and it will resume from where it left off. If it appears frozen at Lodgen/DyndoLOD - IT IS NOT. Let it finish! The only freezing issue at this time occurs after downloading ENB!
+If the dashboard ever appears to have frozen, simply restart the program and it will resume from where it left off. If it appears frozen at Lodgen/DyndoLOD - IT IS NOT. Let it finish!
 
 
 ## Post Installation
