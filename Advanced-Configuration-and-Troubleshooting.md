@@ -84,7 +84,7 @@ LinuxVersion=true
 
 **This step is mandatory to be able to launch MO2 through steam, and therefore actually play Nolvus.**
 
-To install the Redirector automatically, in the Nolvus Dashboard you can click "Manage" on your instance, and then "Setup Steam Redirector".  If this does not work for you, you can manually install it from [here](https://github.com/sableeyed/NolvusDashboard/raw/refs/heads/main/Nolvus.Dashboard/Resources/NolvusLauncher.exe)
+To install the Redirector automatically, in the Nolvus Dashboard you can click "Manage" on your instance, and then "Setup Steam Redirector".  If this does not work for you, you can manually download it from [here](https://github.com/sableeyed/NolvusDashboard/raw/refs/heads/main/Nolvus.Dashboard/Resources/NolvusLauncher.exe)
 
 If manually installing, place the downloaded file in your STEAM INSTALL version of Skyrim (Not Nolvus STOCK GAME). Rename `SkyrimSELauncher.exe` to `SkyrimSELauncher.exe.bak` and rename `NolvusLauncher.exe` to `SkyrimSELauncher.exe`
 
