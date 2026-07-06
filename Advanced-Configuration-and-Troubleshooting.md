@@ -4,6 +4,8 @@ This page aims to bridge the gap between old documentation, answers in various d
 
 Please provide feedback and make suggestions on what can be added or changed.
 
+**For issues not listed here, please check the [FAQ](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions)**
+
 ## Manual Proton Configuration
 
 If the Proton Manager failed to install, you will need to configure your prefix manually. Some knowledge of the terminal and Linux filesystem layout is required.
