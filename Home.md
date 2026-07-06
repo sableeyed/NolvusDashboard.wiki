@@ -34,7 +34,7 @@ Familiar with the Windows version and ready to get started?
 
 ### Advanced Information
 
-- Advanced Troubleshooting Guide (https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
+- [Advanced Troubleshooting Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
 - Roadmap (Work In Progress)
 
 ## System Requirements
