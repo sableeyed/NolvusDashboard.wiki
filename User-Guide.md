@@ -34,11 +34,11 @@ Only the Steam version is supported. GOG and other versions are NOT supported.
 * .NET Runtime 9
 * Winetricks
 * Protontricks
-* Protonup-Qt*
+* Protonup-Qt or ProtonPlus*
 * xrandr
 * xorg-xwayland (if using Wayland)
 
-*protonup-qt is acceptable to install as a flatpak. You can find it on your distribution/Desktop Environment's store app.
+*These are acceptable to install as Flatpak.
 
 ### Step 3: Download the Linux Dashboard
 
