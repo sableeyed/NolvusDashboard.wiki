@@ -165,7 +165,7 @@ If you have done the above correctly you may now click "Manage" on your Nolvus I
 
 ## Proton Manager
 
-The Proton Manager attempts to automatically configure your Proton Prefix for you. If it does not work you will need to do so manually by following Prefix Configuration Guide (WIP).
+The Proton Manager attempts to automatically configure your Proton Prefix for you. If it does not work you will need to do so manually by following the [Prefix Configuration Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting#manual-proton-configuration).
 
 There are only 3 options to this
 
