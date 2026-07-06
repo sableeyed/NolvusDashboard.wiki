@@ -163,11 +163,33 @@ If you have done the above correctly you may now click "Manage" on your Nolvus I
    * Only needed if you created the MO2 Prefix
    * You cannot launch Nolvus this way, it is just so you can manage MO2 without running the Dashboard
 
+## Proton Manager
+
+The Proton Manager attempts to automatically configure your Proton Prefix for you. If it does not work you will need to do so manually by following Prefix Configuration Guide (WIP).
+
+There are only 3 options to this
+
+- Proton Runner - The version of Proton used for configuration
+- Manual Proton Path - Only enabled if Proton Runners were not automatically detected
+- Prefix Directory - Should auto detect Skyrim's Proton Prefix. If the Browse button is grayed out, then it was successful. Otherwise you will need to browse for it manually
+
+<img width="1511" height="745" alt="image" src="https://github.com/user-attachments/assets/d4a41b43-3f79-4b45-be82-4b9d86232233" />
+
+
+Once everything is to your liking, you can click "Next" (not shown). If the orange bar at the top of the dashboard is full and no error occurred, then the installation was successful.
+
+
 ## Finalizing
 
-Assuming everything above worked correctly, download GE-Proton 10.10 and set your Steam Compatibility tool for Skyrim to it.
+Assuming everything above worked correctly, set the Proton version for Skyrim in Steam to GE-Proton 10.10 - a known working version.
 
-If you know what you are doing and would like additional optimizations you can use these launch options, otherwise everything should work fine!
+Other versions that have been reported to work with Nolvus are:
+- GE Proton 10.15
+- GE Proton 10.34
+- Proton CachyOS SLR 20260102 v3 (based on Proton 10)
+- Proton CachyOS SLR 20260602 v3 (based on Proton 11)
+
+To gain additional performance you can add these launch options to Steam - not required by any means:
 
 ```
 DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=0 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%
