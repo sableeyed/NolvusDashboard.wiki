@@ -34,11 +34,13 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 
 *These are acceptable to install as Flatpak.
 
+Ensure winetricks and protontricks are up to date before continuing. Winetricks can be updated through the terminal with `sudo winetricks --self-update` if you are unsure.
+
 ### Step 1: Proton Prefix
 
-If you are starting from a fresh install, I highly recommend deleting the Proton folder for Skyrim before beginning.
+If you are starting from a fresh install (i.e., you have never installed Nolvus before), I highly recommend deleting the Proton folder for Skyrim before beginning.
 
-The location of this folder depends on where Skyrim is installed.
+The location of this folder depends on where Skyrim is installed. If you only have one disk, this is by default in `/home/username/.steam/steamapps/compatdata/489830`. Note that this path may be slightly different depending on if you are using Bazzite, Linux Mint, etc.
 
 If it exists, delete `steamapps/compatdata/489830` - this is the Proton Prefix for Skyrim. If this folder doesn't exist because you have never launched Skyrim, that is fine.
 
@@ -134,6 +136,8 @@ If the dashboard ever appears to have frozen, simply restart the program and it 
 ## Post Installation
 
 ### Prepare your Proton Prefix
+
+Please refer to [Step 1](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#step-1-proton-prefix) of this guide and ensure you have met the requirements.
 
 You will need to download GE-Proton 10.25 with Protonup-Qt. Once you have done that restart Steam. Then,
 
