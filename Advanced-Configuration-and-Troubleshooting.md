@@ -58,7 +58,7 @@ Examples are shown below:
 
 <img width="1179" height="232" alt="image" src="https://github.com/user-attachments/assets/df67d25a-4138-4323-82d0-d4b0031e3b66" />
 
-## DXVK
+## DXVK/ENB
 
 If you are experiencing issues with Complex Parallax or low resolution textures on mountains you will need to do this.
 
