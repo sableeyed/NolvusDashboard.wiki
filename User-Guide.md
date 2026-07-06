@@ -36,7 +36,7 @@ Only the Steam version is supported. GOG and other versions are NOT supported.
 * Protontricks
 * Protonup-Qt or ProtonPlus*
 * xrandr
-* xorg-xwayland (if using Wayland)
+* xorg-xwayland (if using Wayland, the name of this package is different for each Linux Distribution)
 
 *These are acceptable to install as Flatpak.
 
