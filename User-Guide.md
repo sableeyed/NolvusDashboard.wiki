@@ -139,37 +139,23 @@ If the dashboard ever appears to have frozen, simply restart the program and it 
 
 Please refer to [Step 1](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#step-1-proton-prefix) of this guide and ensure you have met the requirements.
 
-You will need to download GE-Proton 10.25 with Protonup-Qt. Once you have done that restart Steam. Then,
-
-- Go to your library
-- Find Skyrim Special Edition and Right Click it and click "Properties"
-- Find the compatibility tab
-- Select "Force the use of a specific Steam Play compatibility tool"
-- Change to GE-Proton 10.25 and close the dialog
-
-Next you will need to delete your Skyrim Proton Prefix, because depending on the version of Proton that "Created" it, the next steps will fail.
-
-- Find the "steamapps" folder where Skyrim is installed
-- Open the "compatdata" folder
-- Delete the folder named "489830"
-- Launch vanilla Skyrim (to the launcher is fine, not the main menu)
-- Close it
-- Open terminal and run `sudo winetricks --self-update` otherwise post install tasks may silently fail
-
 ### Install Launcher and Dependencies
 
-If you have done the above correctly you may now "Manage" your instance and
-
-- Proton Manager (WIP)
-- Setup Steam Redirector (WIP)
-
-as shown in the picture below.
+If you have done the above correctly you may now click "Manage" on your Nolvus Instance to open additional options as shown in the picture below.
 
 <img width="825" height="587" alt="image" src="https://github.com/user-attachments/assets/4e711e7b-0a88-4f8a-8482-7915a80ca036" />
 
 
 ### Additional Options
 
+- Proton Manager
+  * Attempts to automatically configure your Proton Prefix so the terminal is not needed
+  * At the time of writing, this has only been tested on Arch Linux and it's derivatives
+  * If any error code is thrown you will need to MANUALLY configure your prefix
+- Steam Redirector
+  * Attempts to automatically install the Nolvus Launcher so launching Skyrim instead launches ModOrganizer 2
+  * If any errors occur you will need to configure this MANUALLY
+  * Currently expects a specific path layout: `/path/to/Instances/Nolvus Awakening/MO2/ModOrganizer.exe`
 - Create MO2 Prefix
    * Only needed if you want to use MO2 outside of Steam
    * Launching MO2 outside of Steam is useful if you want to add mods
@@ -184,7 +170,7 @@ Assuming everything above worked correctly, download GE-Proton 10.10 and set you
 If you know what you are doing and would like additional optimizations you can use these launch options, otherwise everything should work fine!
 
 ```
-DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=1 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%
+DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=0 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%
 ```
 
 ## Troubleshooting and FAQ
@@ -193,5 +179,4 @@ Ran into trouble?
 Check out the [Frequently Asked Questions](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions) and Advanced Configuration/Troubleshooting Guide (WIP)
 
 If you are having ENB issues such as low quality textures or messed up complex parallax, you can see the [old post-install](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation) instructions on how to setup DXVK.
-
 
