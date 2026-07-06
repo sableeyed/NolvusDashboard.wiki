@@ -200,5 +200,3 @@ Ran into trouble?
 
 Check out the [Frequently Asked Questions](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions) and [Advanced Configuration/Troubleshooting Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
 
-If you are having ENB issues such as low quality textures or messed up complex parallax, you can see the [old post-install](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation) instructions on how to setup DXVK.
-
