@@ -65,8 +65,6 @@ If nothing happens, you did not install .NET Runtime 9, so I recommend you do so
 
 ## Getting Started
 
-The first few frames are, I feel, are very self explanatory.
-
 ### Step 1: Setting up your Dashboard
 
 Select your Skyrim installation directory. This can be a copy and doesn't have to be your steam directory, however whatever you provide MUST be the latest Steam version with the AE content installed.
@@ -74,8 +72,6 @@ Select your Skyrim installation directory. This can be a copy and doesn't have t
 <img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2cad0d3-6cbb-4a73-9e04-9c3cdb906b6d" />
 
 ### Step 2: Nexus Authentication
-
-If the embedded browser does not appear here, I have only seen it be a problem on Bazzite with distrobox.
 
 <img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2381f37-b48e-498c-9422-f6502928c065" />
 
@@ -100,9 +96,10 @@ Next you will need to authenticate with the Nolvus service - this is NOT your Ne
 
 ### Step 4: Mega Authentication
 
+At this point you should be at the "Main Menu" where you select what version of Nolvus to install. Click on the Settings cog next to your username at the top right of the dashboard. Uncheck "Anonymous Connection" and enter your mega credentials and hit "Save". The dashboard will report if it is successful. Afterwards you can press the "Back" button.
+
 This part is highly recommended as using an anonymous connection (the default) may cause files hosted on Mega.nz to fail. If you do not have an account, [register](https://mega.nz/register) one.
 
-Click on the Settings cog next to your username at the top right of the dashboard. Uncheck "Anonymous Connection" and enter your mega credentials and hit "Save". The dashboard will report if it is successful. Afterwards you can press the "Back" button.
 
 <img width="614" height="681" alt="image" src="https://github.com/user-attachments/assets/e08d0510-922c-4c95-80a0-ddbcb782ec2e" />
 
