@@ -90,32 +90,23 @@ If nothing happens, you did not install .NET Runtime 9, so I recommend you do so
 
 ### Step 1: Setting up your Dashboard
 
-Select your Skyrim installation directory. This can be a copy and doesn't have to be your steam directory, however whatever you provide MUST be the latest Steam version with the AE content installed.
+Select your Skyrim installation directory. This can be a copy and doesn't have to be your steam directory, however whatever you provide MUST be the latest Steam version with the AE content installed. At the time of writing, this is version 1.6.1170.
 
 <img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2cad0d3-6cbb-4a73-9e04-9c3cdb906b6d" />
 
 ### Step 2: Nexus Authentication
 
-<img width="1283" height="654" alt="image" src="https://github.com/user-attachments/assets/e2381f37-b48e-498c-9422-f6502928c065" />
-
-<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/b98367b9-a424-440d-ad94-cbb8685d323a" />
-
-
-Enter your Nexus credentials, click "Log in", and then select "Authorise" on the Nolvus SSO Page.
+Click on the button that says "Nexus SSO Authentication", this should spawn a new browser window on the Nexus Mods login page. Enter your credentials, log in, and select the "Authorise" button on the Nolvus SSO Page as shown below.
 
 <img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/07841b57-6465-40e1-92ca-70e41c196101" />
 
-
-You will know it is successful or not.
-
-<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/ea21505d-2ccd-4b95-8e5d-7b7c25471c6b" />
+If successful, there will be a green banner instructing you to click "Next" and the "Next" button will now be enabled.
 
 ### Step 3: Nolvus Authentication
 
 Next you will need to authenticate with the Nolvus service - this is NOT your Nexus login. If you do not have an account you will need to [register](https://www.nolvus.net/account/register)
 
-<img width="1283" height="659" alt="image" src="https://github.com/user-attachments/assets/98fae83d-6da6-46e0-992d-020083f275f9" />
-
+Once you have entered your username and password to Nolvus.net, click the "Next" button.
 
 ### Step 4: Mega Authentication
 
