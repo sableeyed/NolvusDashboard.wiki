@@ -33,6 +33,11 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 * xorg-xwayland (if using Wayland, the name of this package is different for each Linux Distribution)
 
 *These are acceptable to install as Flatpak.
+```shell
+# On CachyOS, run the following command
+sudo pacman -S dotnet-runtime-9.0 winetricks protontricks xorg-xrandr xorg-xwayland --needed
+# This command is different depending on your distribution, the above is just an example
+```
 
 Ensure winetricks and protontricks are up to date before continuing. Winetricks can be updated through the terminal with `sudo winetricks --self-update` if you are unsure.
 
