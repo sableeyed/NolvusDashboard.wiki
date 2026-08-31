@@ -21,6 +21,8 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 * How to install packages (NOT Flatpaks, avoid these when possible)
 * A brief understanding of the Linux command line
 
+Lastly, you should **_NEVER_** run the Nolvus Dashboard as root, nor should you run wine, winetricks, or protontricks as root.
+
 ## Prerequisites
 
 ### Step 0: Ensure you have all the necessary software installed through your package manager
