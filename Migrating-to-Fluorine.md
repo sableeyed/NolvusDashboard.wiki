@@ -144,7 +144,12 @@ prefix. The prefix is not created until you ask for it, and until it exists Fluo
 launch the game with a message about no prefix being configured.
 
 1. Open **Settings → Wine/Proton**.
-2. Choose the Proton version you want to use.
+2. Choose the Proton version you want to use. Known working versions are:
+   * GE-Proton 10.34
+   * GE-Proton 10.15
+   * GE-Proton 10.10
+   * proton-cachyos-10.0-20260102-slr-x86_64_v3
+   * proton-cachyos-11.0-20260602 (steam linux runtime)
 3. Run **Initialize Wine Prefix**.
 4. Wait. The first run does real work — it creates the prefix and applies Fluorine's compatibility
    setup — so give it a few minutes.
