@@ -10,13 +10,15 @@
 
 # Nolvus Advanced Guide
 
+**Sections marked with OBSOLETE are no longer relevant as of dashboard version 3.8.11.4 - or if you have updated to using Fluorine Manager**
+
 This page aims to bridge the gap between old documentation, answers in various discord servers, and "institutional knowledge"
 
 Please provide feedback and make suggestions on what can be added or changed.
 
 **For issues not listed here, please check the [FAQ](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions)**
 
-## Manual Proton Configuration
+## Manual Proton Configuration - OBSOLETE
 
 If the Proton Manager failed to install, you will need to configure your prefix manually. Some knowledge of the terminal and Linux filesystem layout is required.
 
@@ -35,7 +37,7 @@ PROTON_VERSION="GE-Proton10-25" protontricks 489830 dotnet48 vcrun2022 corefonts
 
 Note that protontricks _should_ use the Proton runner that you set in Steam, GE Proton 10.25 is used in this example because it has been known to work.
 
-## Proton Drive Configuration
+## Proton Drive Configuration - OBSOLETE
 
 Once you have finished installing the dependencies in the previous section, you will need to map a new "Drive". This is done to overcome the MAX_PATH limit and is what the Steam Redirector expects by default
 
@@ -80,7 +82,7 @@ ProxyLibrary=dxvk.dll
 LinuxVersion=true
 ```
 
-## Nolvus Launcher
+## Nolvus Launcher - OBSOLETE
 
 **This step is mandatory to be able to launch MO2 through steam, and therefore actually play Nolvus.**
 
