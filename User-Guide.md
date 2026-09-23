@@ -10,6 +10,8 @@
 
 # Nolvus User Guide
 
+**ATTENTION - THIS PAGE IS PENDING A REWRITE. PLEASE IGNORE SECTIONS MARKED OBSOLETE**
+
 This guide provides instructions for using Nolvus Linux to install, configure, and manage the Nolvus mod list on Linux.
 
 Nolvus is NOT officially supported on Linux so do not ask the developers for help.
@@ -43,7 +45,7 @@ sudo pacman -S dotnet-runtime-9.0 winetricks protontricks xorg-xrandr xorg-xwayl
 
 Ensure winetricks and protontricks are up to date before continuing. Winetricks can be updated through the terminal with `sudo winetricks --self-update` if you are unsure.
 
-### Step 1: Proton Prefix
+### Step 1: Proton Prefix - OBSOLETE
 
 **ATTENTION - NEW INSTALLS PLEASE GO HERE: [Fluorine Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Migrating-to-Fluorine) FOR INSTRUCTIONS**
 
@@ -142,20 +144,20 @@ Choose how you would like to manage your errors and begin the installation.
 If the dashboard ever appears to have frozen, simply restart the program and it will resume from where it left off. If it appears frozen at Lodgen/DyndoLOD - IT IS NOT. Let it finish!
 
 
-## Post Installation
+## Post Installation - OBSOLETE
 
-### Prepare your Proton Prefix
+### Prepare your Proton Prefix - OBSOLETE
 
 Please refer to [Step 1](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#step-1-proton-prefix) of this guide and ensure you have met the requirements.
 
-### Install Launcher and Dependencies
+### Install Launcher and Dependencies - OBSOLETE
 
 If you have done the above correctly you may now click "Manage" on your Nolvus Instance to open additional options as shown in the picture below.
 
 <img width="825" height="587" alt="image" src="https://github.com/user-attachments/assets/4e711e7b-0a88-4f8a-8482-7915a80ca036" />
 
 
-### Additional Options
+### Additional Options - OBSOLETE
 
 - Proton Manager
   * Attempts to automatically configure your Proton Prefix so the terminal is not needed
@@ -172,7 +174,7 @@ If you have done the above correctly you may now click "Manage" on your Nolvus I
    * Only needed if you created the MO2 Prefix
    * You cannot launch Nolvus this way, it is just so you can manage MO2 without running the Dashboard
 
-## Proton Manager
+## Proton Manager - OBSOLETE
 
 The Proton Manager attempts to automatically configure your Proton Prefix for you. If it does not work you will need to do so manually by following the [Prefix Configuration Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting#manual-proton-configuration).
 
@@ -188,7 +190,7 @@ There are only 3 options to this
 Once everything is to your liking, you can click "Next" (not shown). If the orange bar at the top of the dashboard is full and no error occurred, then the installation was successful.
 
 
-## Finalizing
+## Finalizing - OBSOLETE
 
 Assuming everything above worked correctly, set the Proton version for Skyrim in Steam to GE-Proton 10.10 - a known working version.
 
