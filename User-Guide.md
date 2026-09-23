@@ -10,7 +10,7 @@
 
 # Nolvus User Guide
 
-**ATTENTION - THIS PAGE IS PENDING A REWRITE. PLEASE IGNORE SECTIONS MARKED OBSOLETE**
+**ATTENTION - THIS PAGE IS PENDING A REWRITE. PLEASE IGNORE SECTIONS MARKED OBSOLETE IF YOU INSTALLED WITH A VERSION NEWER THAN 3.8.11.0**
 
 This guide provides instructions for using Nolvus Linux to install, configure, and manage the Nolvus mod list on Linux.
 
@@ -47,7 +47,7 @@ Ensure winetricks and protontricks are up to date before continuing. Winetricks 
 
 ### Step 1: Proton Prefix - OBSOLETE
 
-**ATTENTION - NEW INSTALLS PLEASE GO HERE: [Fluorine Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Migrating-to-Fluorine) FOR INSTRUCTIONS**
+**ATTENTION - NEW INSTALLS! IF YOU INSTALLED WITH 3.8.11.4 OR NEWER PLEASE GO HERE: [Fluorine Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Migrating-to-Fluorine) FOR INSTRUCTIONS**
 
 If you are starting from a fresh install (i.e., you have never installed Nolvus before), I highly recommend deleting the Proton folder for Skyrim before beginning.
 
