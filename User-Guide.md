@@ -45,6 +45,8 @@ Ensure winetricks and protontricks are up to date before continuing. Winetricks 
 
 ### Step 1: Proton Prefix
 
+**ATTENTION - NEW INSTALLS PLEASE GO HERE: [Fluorine Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Migrating-to-Fluorine) FOR INSTRUCTIONS**
+
 If you are starting from a fresh install (i.e., you have never installed Nolvus before), I highly recommend deleting the Proton folder for Skyrim before beginning.
 
 The location of this folder depends on where Skyrim is installed. If you only have one disk, this is by default in `/home/username/.steam/steamapps/compatdata/489830`. Note that this path may be slightly different depending on if you are using Bazzite, Linux Mint, etc.
