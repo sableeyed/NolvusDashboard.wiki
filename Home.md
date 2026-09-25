@@ -35,7 +35,7 @@ Familiar with the Windows version and ready to get started?
 ### Advanced Information
 
 - [Advanced Troubleshooting Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
-- [Roadmap]()
+- [Roadmap](https://private-user-images.githubusercontent.com/1906931/659179198-19b4521b-cf97-4839-8b0b-2acfc8e6b74d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTAzNjUzNTksIm5iZiI6MTc5MDM2NTA1OSwicGF0aCI6Ii8xOTA2OTMxLzY1OTE3OTE5OC0xOWI0NTIxYi1jZjk3LTQ4MzktOGIwYi0yYWNmYzhlNmI3NGQucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDkyNSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA5MjVUMTkzNzM5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODkxMWYzZWYxMzA0YjVjNzY4Yjc5MTMwZTY0NGFmNzRhNjc1MjQ4ZTUwNGMxZTJlOTE2YTI3OTE0NDdkOTQ4ZCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.ruEP6Q8WBAW-3_Bqvqkzqfke0Z0eCs_U5VKJmbQVUYg)
 
 ## System Requirements
 **Essential Requirements**
@@ -51,7 +51,3 @@ Familiar with the Windows version and ready to get started?
 - xrandr (for resolution detection)
 - xwayland (if using a Wayland compositor)
 - GE-Proton 10.10 (for playing the mod list)
-
-## Roadmap
-
-<img width="1920" height="923" alt="Roadmap" src="https://github.com/user-attachments/assets/19b4521b-cf97-4839-8b0b-2acfc8e6b74d" />
