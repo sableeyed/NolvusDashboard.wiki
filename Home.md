@@ -35,7 +35,7 @@ Familiar with the Windows version and ready to get started?
 ### Advanced Information
 
 - [Advanced Troubleshooting Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
-- Roadmap (Work In Progress)
+- [Roadmap]()
 
 ## System Requirements
 **Essential Requirements**
@@ -51,3 +51,7 @@ Familiar with the Windows version and ready to get started?
 - xrandr (for resolution detection)
 - xwayland (if using a Wayland compositor)
 - GE-Proton 10.10 (for playing the mod list)
+
+## Roadmap
+
+<img width="1920" height="923" alt="Roadmap" src="https://github.com/user-attachments/assets/19b4521b-cf97-4839-8b0b-2acfc8e6b74d" />
