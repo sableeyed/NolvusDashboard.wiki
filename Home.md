@@ -28,13 +28,10 @@ Familiar with the Windows version and ready to get started?
 
 ## Documentation
 
-### For Users
 - [Complete User Guide](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide)
 - [Frequently Asked Questions](https://github.com/sableeyed/NolvusDashboard/wiki/Frequently-Asked-Questions)
-
-### Advanced Information
-
-- [Advanced Troubleshooting Guide](https://github.com/sableeyed/NolvusDashboard/wiki/Advanced-Configuration-and-Troubleshooting)
+- [Switch back to Mod Organizer 2](https://github.com/sableeyed/NolvusDashboard/wiki/Switch-to-Mod-Organizer-2)
+- [Migrating to Fluorine - For users already on Mod Organizer 2](https://github.com/sableeyed/NolvusDashboard/wiki/Migrating-to-Fluorine)
 - [Roadmap](https://raw.githubusercontent.com/sableeyed/image-cdn/refs/heads/master/RoadmapSep2026.png)
 
 ## System Requirements
@@ -50,4 +47,6 @@ Familiar with the Windows version and ready to get started?
 - winetricks (make sure to update with `sudo winetricks --self-update`)
 - xrandr (for resolution detection)
 - xwayland (if using a Wayland compositor)
+- glxinfo (for detecting GPU)
+- lspci (for detecting hardware)
 - GE-Proton 10.10 (for playing the mod list)
