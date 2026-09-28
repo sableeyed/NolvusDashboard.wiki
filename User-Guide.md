@@ -519,7 +519,11 @@ Fluorine opens on your Nolvus instance. Before the game can start, Fluorine need
 
 You only do this once. Every Nolvus instance shares the same prefix.
 
-### 5. Read the player guide, then start the game
+### 5. Disable VFS Caching in Fluorine
+
+Failure to do so will result in a lot of bugs! (Screenshot needed)
+
+### 6. Read the player guide, then start the game
 
 > [!IMPORTANT]
 > Before your first launch, read the Quick Player Guide for your version: [Awakening (v6)](https://www.nolvus.net/guide/awake/appendix/player-guide) · [Ascension (v5)](https://www.nolvus.net/guide/asc/appendix/player-guide). Ascension players should also read the [known issues](https://www.nolvus.net/guide/asc/appendix/knownissues). They cover things you need to do in-game that are easy to get wrong.
