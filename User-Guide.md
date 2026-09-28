@@ -1,4 +1,4 @@
-![Nolvus Banner](https://raw.githubusercontent.com/sableeyed/NolvusDashboard/refs/heads/main/Nolvus.Dashboard/Assets/background-nolvus-banner.svg)
+![Nolvus Banner](https://raw.githubusercontent.com/sableeyed/NolvusDashboard/refs/heads/dev/Nolvus.Dashboard/Assets/background-nolvus-banner-orange.svg)
 
 <div align="center">
 
@@ -68,12 +68,7 @@ dotnet --list-runtimes
 
 You should see a line starting with `Microsoft.NETCore.App 9.`
 
-> [!NOTE]
-> You **do not** need winetricks or protontricks, and you do not need to configure Skyrim's Proton prefix in Steam. Older guides included these steps; Fluorine now handles all of it.
-
-<!-- EDITOR NOTE: The older "User Guide New" page still lists winetricks/protontricks under software requirements, while the Fluorine guide says they are no longer needed. This page follows the Fluorine guide. Confirm before publishing. -->
-
-> [!NOTE]
+> [!CAUTION]
 > Immutable distributions such as **Bazzite** and **SteamOS** install software very differently. Nolvus may run on them, but they are not supported.
 
 ### Hardware requirements
