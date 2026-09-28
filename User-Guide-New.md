@@ -22,7 +22,7 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 - A brief understanding of the Linux command line
 
 > [!WARNING]
-> You should NEVER run the Nolvus Dashboard as root (or with sudo), nor should you run wine, winetricks, or protontricks this way as well.
+> You should NEVER run the Nolvus Dashboard as root (or with sudo), nor should you run wine, winetricks, or protontricks this way either.
 
 ## Requirements
 
