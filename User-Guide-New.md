@@ -93,3 +93,12 @@ sudo apt install dotnet-runtime-9.0 x11-xserver-utils xwayland mesa-utils pciuti
 > [!IMPORTANT]
 > Bazzite and SteamOS are immutable and thus installing packages is vastly different than a traditional system. These distributions are not recommended and you will not receive support for them, though they may be capable of running Nolvus.
 
+## Skyrim Setup
+
+You will need a fresh and legal copy of Skyrim Anniversary Edition or Skyrim Special Edition with the Anniversary Upgrade from Steam.
+
+> [!IMPORTANT]
+> GOG or other versions are not supported.
+
+Ensure you have the Anniversary content installed on Steam. Launch Vanilla Skyrim once to the main menu and when prompted click the Download button. Do not alt-tab off this screen and let it complete.
+
