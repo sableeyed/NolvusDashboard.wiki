@@ -10,7 +10,7 @@
 
 # Nolvus on Linux User Guide
 
-This page takes you from nothing to playing Nolvus on Linux. It covers everything in one place: what you need, how to set up Skyrim, installing the mod list, your first launch, day-to-day use, and fixing problems. If you have done this before, the [Quick checklist](#quick-checklist) at the bottom is all you need.
+This page takes you from nothing to playing Nolvus on Linux. It covers everything in one place: what you need, how to set up Skyrim, installing the mod list, your first launch, day-to-day use, and fixing problems.
 
 > [!IMPORTANT]
 > Nolvus is **not officially supported on Linux**. Do not ask the Nolvus developers or the official Nolvus Discord for help with the Linux version. Use the [Nolvus Linux Discord](https://discord.gg/Tazgf4Tr4u) or [GitHub issues](https://github.com/sableeyed/NolvusDashboard/issues) instead.
