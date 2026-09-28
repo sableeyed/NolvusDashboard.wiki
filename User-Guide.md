@@ -676,3 +676,9 @@ Skyrim itself is untouched by all of this and stays installed in Steam.
 | **Swap** | Disk space Linux uses when memory runs out. The Linux version of the Windows page file. |
 | **Creation Club / Anniversary content** | Extra official content that comes with the Anniversary Edition. Nolvus requires all of it. |
 | **Nexus Premium** | A paid Nexus Mods membership. It makes downloads automatic and removes the speed limit. |
+
+
+<!-- Old performance optimizations
+```
+DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=0 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%
+``` -->
