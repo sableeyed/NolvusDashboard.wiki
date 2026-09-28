@@ -8,7 +8,7 @@
 
 ---
 
-# Frequently Asked Questions
+# Frequently Asked Questions - PAGE PENDING REWRITE
 
 Below you will find common issues that may arise during/after installation and how to resolve them. The answers to these questions assume that you have followed the user guide steps, for example if you used the Dashboard to perform Post Installation tasks, your Nolvus install will be on the `X:\` drive. Think of this like `C:\` or `D:\` on Windows.
 
