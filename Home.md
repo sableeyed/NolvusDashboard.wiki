@@ -23,7 +23,7 @@ While Nolvus is not officially supported on Linux, we have the blessing and supp
 
 Familiar with the Windows version and ready to get started?
 
-1. [Quick Start](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#getting-started)
+1. [Quick Start](https://github.com/sableeyed/NolvusDashboard/wiki/User-Guide#first-launch-of-the-dashboard)
 2. [System Requirements](https://github.com/sableeyed/NolvusDashboard/wiki#system-requirements)
 
 ## Documentation
