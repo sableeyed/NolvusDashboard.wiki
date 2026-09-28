@@ -21,7 +21,8 @@ Please be aware that some knowledge about Linux is assumed and required for the 
 - How to install packages
 - A brief understanding of the Linux command line
 
-Lastly, you should NEVER run the Nolvus Dashboard as root (or with sudo), nor should you run wine, winetricks, or protontricks this way as well.
+> [!WARNING]
+> You should NEVER run the Nolvus Dashboard as root (or with sudo), nor should you run wine, winetricks, or protontricks this way as well.
 
 ## Requirements
 
