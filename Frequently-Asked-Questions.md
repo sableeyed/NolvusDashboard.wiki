@@ -12,7 +12,7 @@
 
 Below you will find common issues that may arise during/after installation and how to resolve them. The answers to these questions assume that you have followed the user guide steps, for example if you used the Dashboard to perform Post Installation tasks, your Nolvus install will be on the `X:\` drive. Think of this like `C:\` or `D:\` on Windows.
 
-## Q: Why is Vanilla Skyrim launching?
+## Q: Why is Vanilla Skyrim launching? (Mod Organizer 2)
 
 The most likely issue is that the `gamePath` variable in ModOrganizer.ini is pointing to the Steam installation of Skyrim and not the Nolvus `STOCK GAME` folder.
 
@@ -32,37 +32,33 @@ base_directory=X:\\Instances\\Nolvus Awakening\\MODS
 
 Save the file and try to launch it again.
 
-## Q: Why is my Dashboard hanging/making no progress during Mod list installation
-
-This is a bug with the built in web browser and it usually only happens after 'ENB Binaries' have been downloaded. All you need to do is restart the dashboard, and it will resume where it left off. If you see the mods "LodGen" or "DyndoLOD" appear as though they are stuck on "extracting", do NOT close the dashboard. These are huge files and just take a long time to process.
-
-## Q: KiLoader detected an unexpected unrecoverable exception from a plugin
+## Q: KiLoader detected an unexpected unrecoverable exception from a plugin (Mod Organizer 2 / Fluorine USVFS)
 
 Try to install the latest version of [KiLoader ENB Satellite](https://www.nexusmods.com/skyrimspecialedition/mods/99404?tab=files)
 
 If this does not fix the issue, you may need to delete your Skyrim Proton Prefix and create it with a different Proton version
 
-## Q: What Proton version should I use?
+## Q: What Proton version should I use? (Mod Organizer 2 / Fluorine)
 
-GE-Proton 10.10 is generally the most stable. Advanced users may try Proton-CachyOS but it may require custom launch options in Steam.
+GE-Proton 10.10 is the most stable experience for normal users.
 
-## Q: I am unable to download files hosted on Mega
+## Q: I am unable to download files hosted on Mega (Dashboard)
 
 Make sure your Mega account is not locked, or try a VPN, or try Anonymous Mode.
 
-## Q: I am unable to download High Poly Head
+## Q: I am unable to download High Poly Head (Dashboard)
 
 This file is hosted on Google Drive and is usually Rate Limited. Download it manually and place the mod in `Cache/Downloads` folder in the Nolvus dashboard folder.
 
-## Q: I am unable to download Olivier Magic Casting
+## Q: I am unable to download Olivier Magic Casting (Dashboard)
 
 This file is hosted on Google Drive and is usually Rate Limited. Download it manually and place the mod in `Cache/Downloads` folder in the Nolvus dashboard folder.
 
-## Q: rundll32.exe could not be started
+## Q: rundll32.exe could not be started (Mod Organizer 2)
 
 This is safe to ignore, just press "no"
 
-## Q: I have issues compiling ReShade/ENB Shaders
+## Q: I have issues compiling ReShade/ENB Shaders (Game)
 
 This should not be an issue if you performed the automated Post Install tasks successfully, otherwise find a copy of `d3dcompiler_47.dll` and place it in the `STOCK GAME` folder of your Nolvus install.
 
