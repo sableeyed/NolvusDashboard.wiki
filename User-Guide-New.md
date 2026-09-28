@@ -78,7 +78,7 @@ Additionally you will need the following software installed through your package
 
 Example installation command for various distribution types:
 
-```
+```bash
 # Arch, CachyOS, EndeavourOS, Manjaro
 sudo pacman -S --needed dotnet-runtime-9.0 xorg-xrandr xorg-xwayland mesa-utils pciutils
 
