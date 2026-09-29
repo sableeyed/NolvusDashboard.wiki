@@ -130,7 +130,9 @@ Arguments: `-D:"X:\Instances\Nolvus Awakening\STOCK GAME\Data" -I:"X:\Instances\
 
 You should use Proton8.0-5 or a GE-Proton8.* if you want to have success with Nemesis. It may work with other versions, but it is confirmed working with these.
 
-You will need to create a symlink in `STOCK GAME\Data` that points to the `Nemesis_Engine` folder. **This should be done automatically for you if you installed your instance with Dashboard 3.8.11.4 or newer.**
+You will need to create a symlink in `STOCK GAME\Data` that points to the `Nemesis_Engine` folder. 
+> [!TIP]
+> This should be done automatically for you if you installed your instance with Dashboard 3.8.11.4 or newer
 
 `ln -s "/path/to/MODS/mods/Nemesis Unlimited Behavior Engine/Nemesis_Engine" "/path/to/STOCK GAME/Data"`
 
