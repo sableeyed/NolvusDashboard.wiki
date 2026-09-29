@@ -521,7 +521,17 @@ You only do this once. Every Nolvus instance shares the same prefix.
 
 ### 5. Disable VFS Caching in Fluorine
 
-Failure to do so will result in a lot of bugs! (Screenshot needed)
+Open the "Executables" option in Fluorine - If you are on an older version your UI will look different.
+
+<img width="1489" height="218" alt="tools" src="https://github.com/user-attachments/assets/5901c32a-a11f-4e17-bfd2-032766146207" />
+
+Go to "Compatibility" and expand the "Advanced" tab and "Disable VFS cache (diagnostic)"
+
+<img width="1637" height="1160" alt="vfs" src="https://github.com/user-attachments/assets/60220e8b-4d75-4277-9bca-2903c8492bcb" />
+
+
+Failure to do this will result in numerous amounts of bugs!
+
 
 ### 6. Read the player guide, then start the game
 
