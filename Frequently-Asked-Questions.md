@@ -8,78 +8,348 @@
 
 ---
 
-# Frequently Asked Questions - PAGE PENDING REWRITE
+# Frequently Asked Questions
 
-Below you will find common issues that may arise during/after installation and how to resolve them. The answers to these questions assume that you have followed the user guide steps, for example if you used the Dashboard to perform Post Installation tasks, your Nolvus install will be on the `X:\` drive. Think of this like `C:\` or `D:\` on Windows.
+Answers to common problems with Nolvus on Linux. Unless a question says otherwise, answers assume the current setup, where you play through **Fluorine Manager**. If you still use Mod Organizer 2, see the [Mod Organizer 2](#mod-organizer-2-no-longer-supported) section at the bottom.
 
-## Q: Why is Vanilla Skyrim launching? (Mod Organizer 2)
+**Jump to:** [Dashboard and installation](#dashboard-and-installation) · [Fluorine](#fluorine) · [Path length (MAX_PATH)](#path-length-max_path) · [Steam and Skyrim](#steam-and-skyrim) · [In game](#in-game) · [Mod Organizer 2](#mod-organizer-2-no-longer-supported)
 
-The most likely issue is that the `gamePath` variable in ModOrganizer.ini is pointing to the Steam installation of Skyrim and not the Nolvus `STOCK GAME` folder.
+---
 
-To fix this, open ModOrganizer.ini in a text editor and ensure the `[General]` section and `[Settings]` section looks like this:
+## Dashboard and installation
+
+### The dashboard doesn't open
+
+The **.NET 9 Runtime** is missing. Install it with your distribution's package manager (not through Wine). To see the actual error, start the dashboard from a terminal inside the `Nolvus` folder:
+
+```bash
+cd /path/to/Nolvus
+./NolvusDashboard
+```
+
+### The resolution list is empty, or downscaling doesn't work
+
+Install **xrandr**. If you use a Wayland desktop, install **XWayland** too, since xrandr depends on it there.
+
+### The install looks stuck
+
+If it is on **LodGen** or **DynDOLOD**, it is not stuck. These are huge and can sit on "extracting" for a long time with no visible progress. Do not close the dashboard.
+
+Anywhere else, it is usually a bug in the dashboard's built-in browser, most often right after the ENB binaries download. Close the dashboard and open it again. It offers to resume where it left off.
+
+### I can't download files hosted on Mega
+
+- Add your Mega account: **settings cog** (top right) → untick **Anonymous Connection** → enter your details → **Save**. Anonymous downloads fail often.
+- If you already use an account, make sure it isn't locked. A VPN, or switching to anonymous mode, can also get a stubborn file through.
+- If the dashboard log shows `HashcashRequired` errors, that is a known problem tracked in [issue #55](https://github.com/sableeyed/NolvusDashboard/issues/55).
+
+### I can't download High Poly Head or Olivier Magic Casting
+
+Both are hosted on Google Drive, which rate-limits automated downloads. Download the file yourself in your browser, put it in `Cache/Downloads` inside the dashboard folder, and resume the install.
+
+### The ENB download fails
+
+enbdev.com sometimes blocks automated downloads. Download [ENB v0.347 for Skyrim SE](http://enbdev.com/mod_tesskyrimse_v0347.htm) yourself, put the zip in `Cache/Downloads` inside the dashboard folder, and resume. Both Ascension (v5) and Awakening (v6) use v0.347 as their base.
+
+### I get disk-full or extraction errors
+
+While installing, the dashboard needs a lot of temporary space on top of the finished install. Extraction errors are almost always a full disk.
+
+1. Close the dashboard and delete the `Cache` folder inside the dashboard folder.
+2. Open the dashboard, click the **settings cog** and set **Number of simultaneous mods installation** to `1`.
+3. Resume the install and choose to stop at the first error.
+
+The dashboard then installs one mod at a time and cleans up after each one.
+
+---
+
+## Fluorine
+
+### What is Fluorine, and what happened to Mod Organizer 2?
+
+**Fluorine Manager** is a native Linux mod manager based on Mod Organizer 2 (MO2). It reads the same instances, profiles and downloads MO2 did. It replaced MO2 because running MO2 under Wine caused too many bugs and setup problems.
+
+Fluorine itself runs natively. The game and the Windows modding tools still need a Wine prefix, but Fluorine creates and manages it for you (see [How do I set up Fluorine's Wine prefix?](#how-do-i-set-up-fluorines-wine-prefix)).
+
+That means you **no longer need** winetricks, protontricks, a Proton setting for Skyrim in Steam, the Proton Manager, the Steam Redirector, or an `X:` drive. Those were all MO2-only steps.
+
+### Where are Fluorine's files?
+
+| What | Where |
+|------|-------|
+| Fluorine itself | `~/.local/share/fluorine/bin` |
+| Wine prefix | `~/.local/share/fluorine/Prefix` |
+| Instance registration | `~/.config/Mod Organizer Team/Mod Organizer.conf` |
+
+Fluorine is installed once and shared by every instance. Your Nolvus instance stays wherever you installed it.
+
+### How is Fluorine installed?
+
+On a new install, the dashboard downloads Fluorine from [Nexus](https://www.nexusmods.com/site/mods/1997) before it builds the instance, using the same Nexus account as everything else. Premium accounts download it automatically; free accounts get a browser window, like any other mod.
+
+If Nexus can't provide the file (an outage, a rate-limited API key, or a free account with no browser available), the dashboard automatically falls back to [Fluorine's GitHub releases](https://github.com/SulfurNitride/Fluorine-Manager/releases/latest). You don't need to do anything differently.
+
+### I installed Nolvus with Mod Organizer 2. How do I switch to Fluorine?
+
+You don't need to reinstall the mod list.
+
+1. Open the dashboard and find your instance in the list.
+2. Press **Play**.
+3. The dashboard notices Fluorine is missing and offers to install it. Accept.
+4. Wait for the download (about 200 MB, downloaded once and shared by all instances).
+5. Fluorine opens on your instance. Now [set up its Wine prefix](#how-do-i-set-up-fluorines-wine-prefix).
+
+Good to know:
+
+- **Your mods, profiles, load order and downloads are not touched.** The switch only adds Fluorine.
+- **The old `MO2` folder is left in your instance, unused.**
+- If you set up the Steam Redirector for MO2, Steam's Play button will still try to open MO2. See [Steam's Play button still opens Mod Organizer 2](#steams-play-button-still-opens-mod-organizer-2).
+- If the game worked under MO2 but now crashes before the main menu, your paths are probably too long for Fluorine. See [Path length (MAX_PATH)](#path-length-max_path).
+
+### How do I set up Fluorine's Wine prefix?
+
+Until the prefix exists, Fluorine refuses to launch the game with a message about no prefix being configured.
+
+1. In Fluorine, open **Settings → Wine/Proton**.
+2. Choose a [known-working Proton version](#which-proton-version-should-i-use).
+3. Click **Initialize Wine Prefix**.
+4. Wait. The first run creates the prefix and applies Fluorine's compatibility setup, so give it a few minutes.
+
+You only do this once; every instance shares the prefix.
+
+If it fails, check the log it writes, `prefix-setup-latest.log`. You can find it with:
+
+```bash
+find ~/.local/share/fluorine -name prefix-setup-latest.log
+```
+
+Running **Initialize Wine Prefix** again rebuilds the prefix from scratch.
+
+### Which Proton version should I use?
+
+These are known to work:
+
+- GE-Proton 10.34
+- GE-Proton 10.15
+- GE-Proton 10.10
+- proton-cachyos-10.0-20260102-slr-x86_64_v3
+- proton-cachyos-11.0-20260602 (Steam Linux Runtime)
+
+GE-Proton 10.10 has the longest track record. Install versions with **ProtonPlus** or **ProtonUp-Qt**, then pick one in Fluorine's **Settings → Wine/Proton**. If one gives you trouble, pick another and run **Initialize Wine Prefix** again.
+
+### "Fluorine Manager is not installed" when I press Play
+
+You pressed **Play** on the instance *details* screen. Go back to the instance list and press **Play** there. The offer to install Fluorine only appears on the list.
+
+### "An instance of Fluorine Manager is already running!"
+
+Fluorine is still open, possibly in the background. Close it and try again. The dashboard will not start a second copy, and its **Play** button stays disabled while Fluorine is running.
+
+### Fluorine opens the wrong instance, or asks me to pick one
+
+Launch it with **Play** in the dashboard, which points Fluorine at the instance you chose. Desktop shortcuts are tied to one instance each, so a shortcut made for a different instance opens that one instead.
+
+### How do I start Nolvus without the dashboard?
+
+Use **Manage → Add Desktop Shortcut** on the instance once. The shortcut opens Fluorine directly on that instance.
+
+### A tool won't run because it's a Windows executable
+
+In Fluorine, open **Edit Executables**, select the tool and enable **Use Proton**. Make sure a Proton version is selected in **Settings → Wine/Proton**.
+
+### How do I update Fluorine?
+
+Fluorine updates itself and tells you when an update is available. To check by hand, use **Check for updates now** in its settings; **Check for updates on startup** controls whether it checks every time it opens. Updates are applied in place and keep anything you've added to Fluorine's folder.
+
+The dashboard does not update Fluorine. It installs it once and then leaves it alone, so it never overwrites a newer version Fluorine installed itself.
+
+### Fluorine won't start at all
+
+Delete the Fluorine program and let the dashboard fetch it again:
+
+```bash
+rm -rf ~/.local/share/fluorine/bin
+```
+
+Then press **Play** on any instance in the dashboard's list and accept the offer to install. This only removes the program. Your Wine prefix, mods, profiles and downloads are all outside that folder and survive.
+
+---
+
+## Path length (MAX_PATH)
+
+### Why does the length of my install path matter?
+
+Skyrim and most of its tools are Windows programs, and Windows limits file paths to **260 characters**. Wine shows your Linux folders to those programs as `Z:\` followed by the full Linux path, so a long install path eats into that limit before any mod files are counted. Deeply nested mod files then go over it.
+
+Typical symptoms:
+
+- The game crashes about 20 seconds after launch, before the main menu.
+- Mods fail to load, or tools fail to write files, with confusing errors.
+- Paths in error messages look cut off.
+- Nolvus Awakening (v6) doesn't start at all.
+
+This got more common with the switch to Fluorine. The old MO2 setup mapped an `X:` drive straight to the Nolvus folder, so paths started with a short `X:\Instances\...`. Fluorine's prefix only has `C:` and `Z:`, and Fluorine writes out full host paths, so an install that worked under MO2 can go over the limit after switching ([issue #59](https://github.com/sableeyed/NolvusDashboard/issues/59)). Installs on secondary drives mounted by UUID, such as `/run/media/you/9c4e1f2a-6b3d-4a17-8e52-0d7fc3b91a84/...`, are the usual culprit.
+
+### How do I check whether my paths are too long?
+
+Run this from your instance directory (the folder containing `STOCK GAME`, `MODS` and `TOOLS`). If you already made a [short symlink](#how-do-i-shorten-my-install-path), run it from the symlink instead.
+
+```bash
+cd "/path/to/your/instance"
+find "$PWD" | awk '{ print length($0) + 2, $0 }' | sort -rn | head
+```
+
+It lists your ten longest paths with their length as Windows sees them (including the `Z:` prefix). If the top numbers are near or above 260, shorten your install path.
+
+### How do I shorten my install path?
+
+The simplest fix is to install to a short path in the first place, such as `~/Games/Nolvus`. For an existing install, you don't need to move anything. Create a short symlink and point Fluorine at it.
+
+**1. Find your instance directory.** It's the folder you picked when installing, the one containing `STOCK GAME`, `MODS` and `TOOLS`. It can be anywhere, so check the real path rather than assuming.
+
+**2. Create a symlink at the root of your filesystem.** For example, if your instance is at `/run/media/you/9c4e1f2a-6b3d-4a17-8e52-0d7fc3b91a84/Nolvus/Instances/Nolvus Awakening`:
+
+```bash
+sudo ln -s "/run/media/you/9c4e1f2a-6b3d-4a17-8e52-0d7fc3b91a84/Nolvus/Instances/Nolvus Awakening" /Nolvus
+```
+
+Everything in the instance is now reachable through `/Nolvus`. Any short name works, as long as nothing already exists with that name in `/`. The symlink doesn't move or copy anything, and the original path keeps working.
+
+> [!WARNING]
+> To remove the symlink later, use `sudo rm /Nolvus` with **no** `-r` and **no** trailing slash. `rm -r /Nolvus/` deletes your actual Nolvus files.
+
+**3. Point Fluorine at the short path.** The symlink does nothing until Fluorine uses it.
+
+1. Open Fluorine on your instance.
+2. Open **Edit Executables** and change the binary paths of the game **and every tool** so they start with `/Nolvus/...` instead of the long path.
+3. Check **Settings → Paths** and update anything still using the long path.
+
+Change them everywhere, not only for the executable that was failing. What matters is the length of every file a tool touches, not just the tool's own path.
+
+**4. Check again** by running the [length check](#how-do-i-check-whether-my-paths-are-too-long) from `/Nolvus`.
+
+---
+
+## Steam and Skyrim
+
+### Vanilla Skyrim starts instead of Nolvus
+
+Start Nolvus with **Play** in the dashboard, from Fluorine, or with a desktop shortcut. Nolvus runs from its own copy of the game (`STOCK GAME`), so Steam's Play button always starts unmodded Skyrim.
+
+On Mod Organizer 2, see [Vanilla Skyrim launches through Mod Organizer 2](#vanilla-skyrim-launches-through-mod-organizer-2).
+
+### Steam's Play button still opens Mod Organizer 2
+
+The Steam Redirector from the MO2 setup is still installed. To remove it, in Steam go to Skyrim's **Properties → Installed Files → Verify integrity of game files**. This restores Skyrim's original launcher.
+
+To undo it by hand instead, go to Steam's Skyrim folder (not the Nolvus `STOCK GAME` folder):
+
+1. Delete `SkyrimSELauncher.exe` (this is the Nolvus launcher).
+2. Rename `SkyrimSELauncher.exe.bak` back to `SkyrimSELauncher.exe`.
+3. Delete `instancepath.txt`.
+
+### The Anniversary Edition download never appears
+
+Close the game and delete `Skyrim.ini` and `SkyrimPrefs.ini` from Skyrim's Proton prefix in your Steam library:
 
 ```
+steamapps/compatdata/489830/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/
+```
+
+Start Skyrim from Steam again and the download prompt should appear. If it still doesn't, open the **Creation Club** menu from the main menu and install every item manually.
+
+### Do my Steam launch options still work?
+
+You will need to configure the launch options in Fluorine by opening the Executables options and adding your launch options in the "Per Wrapper Options" in the "Advanced" dropdown for the SKSE binary. MO2 will use Steam's launch options.
+
+---
+
+## In game
+
+### KiLoader detected an unexpected unrecoverable exception from a plugin
+
+1. Install the latest version of [KiLoader ENB Satellite](https://www.nexusmods.com/skyrimspecialedition/mods/99404?tab=files).
+2. If that doesn't fix it, try a different Proton version. In Fluorine, choose another version in **Settings → Wine/Proton** and run **Initialize Wine Prefix** again. On MO2, delete Skyrim's Proton prefix and create it again with a different Proton version.
+3. The direct cause of this error is unknown but it has only been observed with MO2 and Fluorine using USVFS - which MO2 also uses. This was a big reason for the switch to Fluorine as FUSE does not have this issue.
+
+### "rundll32.exe could not be started"
+
+Safe to ignore. Press **No**.
+
+### ReShade or ENB shaders fail to compile
+
+The prefix setup normally takes care of this. If it didn't, find a copy of `d3dcompiler_47.dll` and put it in the `STOCK GAME` folder of your instance.
+
+### The game crashes immediately after I chose DLAA
+
+DLAA only works on NVIDIA RTX cards, and anti-aliasing can't be changed after installation. Reinstall the instance with **TAA**. Your archive of downloads is kept, so nothing has to be downloaded again.
+
+### My controller doesn't work
+
+Set the environment variable `PROTON_DISABLE_HIDRAW=1`.
+
+- **Fluorine:** Open the "Executables" menu under "Options" on the right hand side of the screen (next to the "Run" button)
+  - Under SKSE select the "Advanced" dropdown
+  - Add `PROTON_DISABLE_HIDRAW=1` to the "Per Wrapper Options"
+
+- **Mod Organizer 2:** add it to Skyrim's launch options in Steam: `PROTON_DISABLE_HIDRAW=1 %command%`. If you already have launch options ending in `%command%`, add `PROTON_DISABLE_HIDRAW=1` anywhere before `%command%`.
+
+
+---
+
+## Mod Organizer 2 (no longer supported)
+
+> [!CAUTION]
+> Mod Organizer 2 has been replaced by Fluorine and is **no longer supported**. You will not get help setting it up. These answers are for people already running it. Setup steps are on [Switch to Mod Organizer 2](https://github.com/sableeyed/NolvusDashboard/wiki/Switch-to-Mod-Organizer-2). For most MO2 problems, the easiest fix is [switching to Fluorine](#i-installed-nolvus-with-mod-organizer-2-how-do-i-switch-to-fluorine).
+
+### Mod Organizer 2 doesn't launch from Steam
+
+MO2 is started through Steam by the **Nolvus Launcher** (Steam Redirector), which you have to install by hand:
+
+1. Download the [Nolvus Launcher](https://github.com/sableeyed/NolvusDashboard/raw/0cf8f4f86654911840b241cf07967a07f8729675/Nolvus.Dashboard/Resources/NolvusLauncher.exe).
+2. Put it in Steam's Skyrim folder (**not** the Nolvus `STOCK GAME` folder).
+3. Rename `SkyrimSELauncher.exe` to `SkyrimSELauncher.exe.bak`, then rename `NolvusLauncher.exe` to `SkyrimSELauncher.exe`.
+4. In the same folder, create `instancepath.txt` containing the full Linux path to Mod Organizer 2, for example:
+
+   ```
+   /full/path/to/Instances/Nolvus Awakening/MO2/ModOrganizer.exe
+   ```
+
+### Vanilla Skyrim launches through Mod Organizer 2
+
+`gamePath` in `ModOrganizer.ini` points at Steam's Skyrim instead of the Nolvus `STOCK GAME` folder. Open `ModOrganizer.ini` in a text editor and make sure these lines look like this (replace `Nolvus Awakening` with your instance name, such as `Nolvus Ascension`):
+
+```ini
 [General]
 gameName=Skyrim Special Edition
 selected_profile=@ByteArray(Nolvus Awakening)
 gamePath=@ByteArray(X:\\Instances\\Nolvus Awakening\\STOCK GAME)
-version=2.4.4
-first_start=false
-...
+
 [Settings]
 base_directory=X:\\Instances\\Nolvus Awakening\\MODS
 ```
 
-Save the file and try to launch it again.
+### "Failed to set up data paths" or "Your user probably lacks permission"
 
-## Q: KiLoader detected an unexpected unrecoverable exception from a plugin (Mod Organizer 2 / Fluorine USVFS)
+Check each of these:
 
-Try to install the latest version of [KiLoader ENB Satellite](https://www.nexusmods.com/skyrimspecialedition/mods/99404?tab=files)
+- **Wine drives** (`protontricks 489830 --gui` → *Select the default wine prefix* → *Run winecfg* → **Drives**):
+  - `Z:` must map to `/`. This is the default.
+  - `X:` must map to the folder that **contains** the `Instances` folder, e.g. `/home/you/Games/Nolvus`, not the instance itself.
+- **Dependencies** are installed in Skyrim's prefix:
 
-If this does not fix the issue, you may need to delete your Skyrim Proton Prefix and create it with a different Proton version
+  ```bash
+  PROTON_VERSION="GE-Proton10-25" protontricks 489830 dotnet48 vcrun2022 corefonts dxvk d3dcompiler_47 fontsmooth=rgb win10
+  ```
 
-## Q: What Proton version should I use? (Mod Organizer 2 / Fluorine)
+- **`ModOrganizer.ini`** uses `X:` paths that match your drive mapping. If you installed to a custom folder without an `Instances` folder, change every path in it to match.
 
-GE-Proton 10.10 is the most stable experience for normal users.
+<details>
+<summary>Reference: A known working ModOrganizer.ini</summary>
 
-## Q: I am unable to download files hosted on Mega (Dashboard)
+Replace `Nolvus Awakening` with your instance name. Each of your executables under `[customExecutables]`.
 
-Make sure your Mega account is not locked, or try a VPN, or try Anonymous Mode.
-
-## Q: I am unable to download High Poly Head (Dashboard)
-
-This file is hosted on Google Drive and is usually Rate Limited. Download it manually and place the mod in `Cache/Downloads` folder in the Nolvus dashboard folder.
-
-## Q: I am unable to download Olivier Magic Casting (Dashboard)
-
-This file is hosted on Google Drive and is usually Rate Limited. Download it manually and place the mod in `Cache/Downloads` folder in the Nolvus dashboard folder.
-
-## Q: rundll32.exe could not be started (Mod Organizer 2)
-
-This is safe to ignore, just press "no"
-
-## Q: I have issues compiling ReShade/ENB Shaders (Game)
-
-This should not be an issue if you performed the automated Post Install tasks successfully, otherwise find a copy of `d3dcompiler_47.dll` and place it in the `STOCK GAME` folder of your Nolvus install.
-
-## Q: MO2 is not launching
-
-You will need to install the Steam Redirector as shown in the user guide. If that did not work, please install it [manually](https://github.com/sableeyed/NolvusDashboard/wiki/Post-Installation#nolvus-launcher).
-
-## Q: My controller is not working
-
-Open your steam launch options for Skyrim and set (or add) the following `PROTON_DISABLE_HIDRAW=1 %command%` parameters. If you already have something with `%command%`, just add `PROTON_DISABLE_HIDRAW=1` somewhere before it.
-
-## Q: MO2 failed to set up data paths / Your user probably lacks permission
-
-### Check your ModOrganizer.ini and wine drive settings
-- `Z:` must map to `/` (this is the default for every wine prefix)
-- `X:` must map to `/path/to/Nolvus` where `Nolvus` is the folder that contains the `Instances` folder (e.g., `/home/maddie/Library/Nolvus`)
-  * My full path to Nolvus Awakening looks like this `/home/maddie/Library/Nolvus/Instances/Nolvus Awakening`, you MUST have `X:` pointing to the `Nolvus` folder that contains the `Instances` folder, unless you know what you are doing and can resolve errors manually!
-- Make sure you have ran `protontricks 489830 vcrun2022 dotnet48 d3dcompiler_47 dxvk`
-- Compare your ModOrganizer.ini to the one listed below (If you followed the above instructions you can use this ModOrganizer.ini, just replace "Nolvus Awakening" with your instance name if applicable - like "Nolvus Ascension" or "Graphics Only", etc.)
-
-```
+```ini
 [General]
 gameName=Skyrim Special Edition
 selected_profile=@ByteArray(Nolvus Awakening)
@@ -323,4 +593,52 @@ steamQuery\SSEEdit.exe=65536
 
 ```
 
+</details>
 
+### .NET Framework fails to install, or Mod Organizer 2 won't start
+
+Skyrim's Proton prefix was probably created with Valve's Proton, which the MO2 dependencies don't install cleanly into. Start the prefix over:
+
+1. Delete Skyrim's prefix folder, `steamapps/compatdata/489830`, in your Steam library.
+2. In Steam, open Skyrim's **Properties → Compatibility**, tick **Force the use of a specific Steam Play compatibility tool** and choose **GE-Proton10-25**.
+3. Launch Skyrim once from Steam, then quit.
+4. Run the `protontricks` command from the [previous answer](#failed-to-set-up-data-paths-or-your-user-probably-lacks-permission).
+
+Then redo the drive setup from [Switch to Mod Organizer 2](https://github.com/sableeyed/NolvusDashboard/wiki/Switch-to-Mod-Organizer-2#proton-drive-configuration).
+
+### Paths are too long on Mod Organizer 2
+
+MO2 avoids the Windows [path limit](#why-does-the-length-of-my-install-path-matter) with the `X:` drive, so paths start with a short `X:\Instances\...`. If you get path errors, check that `X:` is mapped and that `ModOrganizer.ini` uses `X:` paths everywhere (see [above](#failed-to-set-up-data-paths-or-your-user-probably-lacks-permission)).
+
+### Complex Parallax looks wrong, or mountains have low-resolution textures
+
+Only do this if you actually see these problems.
+
+1. Download [DXVK 2.7.1](https://github.com/doitsujin/dxvk/releases#release-v2.7.1). Newer versions are untested.
+2. Copy `d3d11.dll` from its `x64` folder into your `STOCK GAME` folder and rename the copy to `dxvk.dll`. Leave the existing `d3d11.dll` in `STOCK GAME` alone.
+3. Add this to `enblocal.ini`:
+
+   ```ini
+   [PROXY]
+   EnableProxyLibrary=true
+   InitProxyFunctions=true
+   ProxyLibrary=dxvk.dll
+
+   [GLOBAL]
+   LinuxVersion=true
+   ```
+
+<!-- EDITOR NOTE: This fix came from the MO2 setup page. If it also applies to Fluorine installs, move it to the "In game" section. -->
+
+### Are there Steam launch options that improve performance?
+
+These are optional. Add them to Skyrim's launch options in Steam, or in Fluorine's "Per Wrapper Options" for SKSE:
+
+<details>
+<summary>Show launch options</summary>
+
+```
+DXVK_CONFIG="dxgi.maxFrameLatency = 1; dxgi.syncInterval = 0; d3d11.maxTessFactor = 8; dxvk.tearFree = False" PROTON_LOG=0 PULSE_LATENCY_MSEC=60 MANGOHUD=0 PROTON_ENABLE_NVAPI=1 PROTON_DLSS_UPGRADE=1 PROTON_FSR4_UPGRADE=1 PROTON_FSR4_RDNA3_UPGRADE=1 PROTON_USE_NTSYNC=1 PROTON_ENABLE_WAYLAND=1 PROTON_DLSS_INDICATOR=0 PROTON_DXVK_GPLASYNC=1 DXVK_ASYNC=1 %command%
+```
+
+</details>
