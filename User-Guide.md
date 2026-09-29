@@ -527,8 +527,8 @@ Open the "Executables" option in Fluorine - If you are on an older version your 
 
 Go to "Compatibility" and expand the "Advanced" tab and "Disable VFS cache (diagnostic)"
 
-<img width="1637" height="1160" alt="vfs" src="https://github.com/user-attachments/assets/60220e8b-4d75-4277-9bca-2903c8492bcb" />
 
+<img width="818" height="580" alt="vfs" src="https://github.com/user-attachments/assets/4b282776-3f4e-422c-8760-19000037e0c7" />
 
 Failure to do this will result in numerous amounts of bugs!
 
