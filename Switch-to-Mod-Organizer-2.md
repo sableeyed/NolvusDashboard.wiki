@@ -115,3 +115,13 @@ Game Data Path: `X:\Instances\Nolvus Awakening\STOCK GAME\data\`
 Output Path `X:\Instances\Nolvus Awakening\MODS\overwrite\` OR you can make a "New Empty Mod" in MO2 and point the output path to that folder.
 
 Then click OK and you are done.
+
+## xEdit
+
+Make sure xEdit is configured the following way in MO2.
+
+Binary: `X:\Instances\Nolvus Awakening\TOOLS\SSE Edit\SSEEdit.exe`
+
+Start in: `X:\Instances\Nolvus Awakening\TOOLS\SSE Edit`
+
+Arguments: `-D:"X:\Instances\Nolvus Awakening\STOCK GAME\Data" -I:"X:\Instances\Nolvus Awakening\MODS\profiles\Nolvus Awakening\Skyrim.ini" -P:"X:\Instances\Nolvus Awakening\MODS\profiles\Nolvus Awakening\plugins.txt"`
