@@ -284,6 +284,12 @@ The prefix setup normally takes care of this. If it didn't, find a copy of `d3dc
 
 DLAA only works on NVIDIA RTX cards, and anti-aliasing can't be changed after installation. Reinstall the instance with **TAA**. Your archive of downloads is kept, so nothing has to be downloaded again.
 
+### The game crashes and I see winhttp/dxgi in the crash log
+
+```
+RESHADE_DISABLE_NETWORK_HOOK=1
+```
+
 ### My controller doesn't work
 
 Set the environment variable `PROTON_DISABLE_HIDRAW=1`.
