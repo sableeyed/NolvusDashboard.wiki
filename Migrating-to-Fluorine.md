@@ -128,7 +128,7 @@ go through it:
 2. Open the executables editor (**Edit Executables**) and change the binary paths of your tools and
    of the game so they start with your new short path — `/Nolvus/...` instead of
    `/mnt/9c4e1f2a-.../Nolvus/...`.
-3. Check **Settings → Paths** and update anything still pointing at the long path.
+3. If you are asked to update the registry key of the managed game, select yes.
 
 Change them everywhere, not just for the executable that was failing. It is the total path length
 of the files a tool touches that matters, not the path of the tool itself.
