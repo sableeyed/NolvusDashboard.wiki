@@ -638,7 +638,7 @@ Only do this if you actually see these problems.
 
 ### Are there Steam launch options that improve performance?
 
-These are optional. Add them to Skyrim's launch options in Steam, or in Fluorine's "Per Wrapper Options" for SKSE:
+These are optional. Add them to Skyrim's launch options in Steam, or in Fluorine's "Per Wrapper Options" for SKSE - omit `%command%` in Fluorine:
 
 <details>
 <summary>Show launch options</summary>
